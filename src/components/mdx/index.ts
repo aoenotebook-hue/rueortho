@@ -21,3 +21,4 @@ export { default as table } from './Table.astro';
  * `th` gets `scope="col"`, which markdown does not emit. See TableHeader.astro.
  */
 export { default as th } from './TableHeader.astro';
+export { default as FractureRepair } from './FractureRepair.astro';

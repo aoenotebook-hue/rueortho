@@ -192,9 +192,9 @@ const jsonLd = {
       and still emitted in the JSON-LD above, so the review record is intact;
       only the visible dates went.
     */}
-    <p class="mt-12 border-t border-border pt-6 text-sm text-muted" data-pagefind-ignore>
+    {!entry.data.draft && <p class="mt-12 border-t border-border pt-6 text-sm text-muted" data-pagefind-ignore>
       {tr('article.writtenBy')} <span class="font-semibold text-ink">{author.name[locale]}</span>
-    </p>
+    </p>}
 
     <div data-pagefind-ignore>
       <Callout type="info">{tr('footer.disclaimer')}</Callout>
@@ -202,4 +202,4 @@ const jsonLd = {
   </article>
 </Container>
 
-<script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
+{!entry.data.draft && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />}

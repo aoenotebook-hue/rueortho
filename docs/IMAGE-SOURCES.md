@@ -717,3 +717,14 @@ patient-care apps and that it may be used on this site. The **exact attribution
 wording is still his to confirm** — the proposal above is in use on the four
 app-derived articles, which are all `draft: true` and therefore not published,
 so nothing goes public under wording he has not read.
+
+## Smoking and fracture healing
+
+Shared Thai and English assets, 20 December 2026. The two WebP files are in
+`public/images/basics/smoking-and-fracture-healing/`. No third-party source images were used.
+
+| File | Source | Licence / rights |
+| --- | --- | --- |
+| bridging.webp | OpenAI image generation for this article, two examples of bone bridging, 960 × 720 | Generated for the site owner under OpenAI terms |
+| support.webp | OpenAI image generation for this article, patient calling for support, 960 × 720 | Generated for the site owner under OpenAI terms |
+| FractureRepair.astro | Original inline SVG blood supply diagram and staged healing animation created in this project | Project Apache-2.0 licence |
