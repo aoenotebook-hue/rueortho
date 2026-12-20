@@ -6,7 +6,7 @@ is served at `/`; English is mirrored under `/en/`.
 
 **Live site: <https://easybone.org>**
 
-A static site — 135 built pages plus the 404 page, no server, no database. 86 published articles (43 topics in two languages) across five
+A static site — 137 built pages plus the 404 page, no server, no database. 88 published articles (44 topics in two languages) across five
 libraries (conditions, body basics, tests and imaging, treatments,
 rehabilitation), a body map, a clip gallery and offline-capable search.
 
