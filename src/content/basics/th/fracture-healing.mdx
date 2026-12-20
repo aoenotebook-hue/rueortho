@@ -51,6 +51,9 @@ translationPending: false
 draft: false
 ---
 
+import { getResourceBySlug } from '../../../lib/resources';
+import { localizePath } from '../../../i18n/utils';
+
 <KeyFacts>
 - เฝือกหรือเหล็กดามไม่ได้ทำให้กระดูกติด แต่จับปลายกระดูกให้นิ่งพอที่ร่างกายจะทำงานได้
 - กระดูกเป็นเนื้อเยื่อไม่กี่ชนิดที่หายด้วยเนื้อกระดูกใหม่ ไม่ใช่หายด้วยแผลเป็น
@@ -140,6 +143,10 @@ draft: false
   width={1024}
   height={765}
 />
+
+{(await getResourceBySlug('basics', 'th', 'smoking-and-fracture-healing')) && (
+  <p><a href={localizePath('/basics/smoking-and-fracture-healing', 'th')}>สูบบุหรี่แล้วกระดูกติดช้าจริงหรือ?</a></p>
+)}
 
 ## เมื่อกระดูกไม่ติด
 

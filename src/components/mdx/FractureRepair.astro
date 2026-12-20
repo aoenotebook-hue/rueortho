@@ -1,0 +1,114 @@
+---
+import { getLocaleFromUrl } from '../../i18n/utils';
+
+interface Props { diagram?: boolean }
+const { diagram = false } = Astro.props;
+const th = getLocaleFromUrl(Astro.url) === 'th';
+const stages = th ? [
+  ['ลิ่มเลือด', 'เลือดที่ออกบริเวณรอยหักจับตัวเป็นลิ่ม ร่างกายเริ่มซ่อมแซม'],
+  ['เนื้อเยื่ออ่อน', 'เนื้อเยื่ออ่อนเริ่มเชื่อมปลายกระดูก ในรายที่ติดช้าอาจยังเชื่อมไม่เต็มที่'],
+  ['กระดูกใหม่', 'เนื้อเยื่ออ่อนค่อย ๆ เปลี่ยนเป็นกระดูกแข็ง ภาพล่างยังเห็นช่องว่าง'],
+  ['ปรับรูปร่าง', 'กระดูกส่วนเกินค่อย ๆ ลดลง ส่วนภาพล่างเพิ่งเริ่มมีเนื้อกระดูกเชื่อมกัน'],
+] : [
+  ['Blood clot', 'Blood clots around the break. Repair begins in both examples.'],
+  ['Soft callus', 'Soft tissue starts to bridge the break. In the slower example it has not yet crossed the gap.'],
+  ['Hard callus', 'New bone replaces soft tissue. The lower example still has a gap.'],
+  ['Remodelling', 'The upper bone gradually regains its shape. In the lower example, bone is only beginning to bridge the break.'],
+];
+const supply = th ? 'หลอดเลือดนำออกซิเจนไปยังรอยหัก' : 'Blood vessels bring oxygen to the break';
+const labels = diagram ? [supply] : th ? ['การติดของกระดูกตามปกติ','ตัวอย่างกระดูกติดช้า'] : ['Typical healing','One example of slower healing'];
+---
+<figure class="repair" data-player={!diagram || undefined} data-stage="0">
+  {labels.map((label,i) => (
+    <div class:list={['track',{slow:i===1}]}>
+      <strong>{label}</strong>
+      <svg viewBox="0 0 320 92" aria-hidden="true">
+        <g fill="#fff2cf" stroke="#977449" stroke-width="1.5" stroke-linejoin="round">
+          <path d="M13 24 Q70 33 155 28 L147 40 159 49 149 64 Q70 59 13 68 Q4 46 13 24Z"/>
+          <path d="M165 28 Q250 33 307 24 Q316 46 307 68 Q250 59 159 64 L169 48 157 39Z"/>
+          <path d="M17 37 Q70 43 144 39 L145 53 Q68 49 17 55Z M175 39 Q250 43 303 37 L303 55 Q250 49 176 53Z" fill="#e9bb86" stroke="none"/>
+        </g>
+        {diagram ? (
+          <g fill="none" stroke="#bc4940" stroke-linecap="round">
+            <path stroke-width="5" d="M16 9 Q103 5 122 16 T153 23 M304 82 Q212 88 177 70"/>
+            <path stroke-width="2" d="M92 9 Q121 8 147 31 M125 17 Q137 2 171 13 L164 25 M139 23 L139 35 M195 78 Q177 86 150 68 M219 82 Q192 76 183 61 M165 68 L175 79"/>
+            <g fill="#be5047"><circle cx="153" cy="23" r="3"/><circle cx="177" cy="70" r="3"/><circle cx="165" cy="68" r="2"/></g>
+          </g>
+        ) : (
+          <g>
+            <path class="clot" fill="#b84e48" opacity=".88" d="M142 28 Q159 9 177 30 L170 45 Q189 74 157 73 Q126 71 143 49Z"/>
+            <path class="bridge" d="M107 29 C137 29 133 14 160 14 S183 29 213 29 L213 63 C184 63 181 78 160 78 S133 63 107 63Z"/>
+            <path class="gap" d="M159 13 L153 39 164 49 156 79" fill="none" stroke="#f2f8f7" stroke-width="8"/>
+          </g>
+        )}
+      </svg>
+    </div>
+  ))}
+  {!diagram && <>
+    <div class="controls" hidden>
+      <button type="button" data-play data-pause={th?'หยุดชั่วคราว':'Pause'} data-start={th?'เล่น':'Play'}>{th?'เล่น':'Play'}</button>
+      <button type="button" data-replay>{th?'เล่นใหม่':'Replay'}</button>
+      <button type="button" data-next>{th?'ขั้นต่อไป':'Next stage'}</button>
+    </div>
+    <ol aria-live="polite">
+      {stages.map(([title, text],i) => <li><strong>{i+1}. {title}</strong> — {text}</li>)}
+    </ol>
+    <figcaption>{th?'ภาพจำลอง ระยะเวลาแต่ละช่วงแตกต่างกัน การสูบบุหรี่เพิ่มโอกาสกระดูกติดช้า แต่ไม่ได้เกิดขึ้นกับทุกคน':'Illustration only. Stages vary in length. Smoking can slow healing, but individual outcomes vary.'}</figcaption>
+  </>}
+</figure>
+<style>
+  .repair {margin:1.5rem 0; padding:1rem; background:#f2f8f7; color:#183f42; border-radius:14px}
+  .track {text-align:center}
+  svg {display:block; width:100%; max-width:27rem; margin:auto}
+  .bridge,.gap {opacity:0}
+  .bridge {fill:#82c9bd; stroke:#287669; stroke-width:1.5; transform-origin:160px 46px}
+  [data-stage]:not([data-stage="0"]) .clot {opacity:0}
+  [data-stage]:not([data-stage="0"]) .bridge {opacity:1}
+  [data-stage="2"] .track:not(.slow) .bridge,[data-stage="3"] .bridge {fill:#ffdf9a; stroke:#977449}
+  [data-stage="3"] .track:not(.slow) .bridge {transform:scaleY(.62); fill:#fff2cf}
+  [data-stage="1"] .slow .gap,[data-stage="2"] .slow .gap {opacity:1}
+  [data-stage="2"] .slow .gap {stroke-width:4}
+  @media (prefers-reduced-motion:no-preference) {
+    .bridge,.clot,.gap {transition:opacity 1s,fill 1.6s,transform 2s,stroke-width 1s}
+  }
+  .controls:not([hidden]) {display:flex; flex-wrap:wrap; gap:.5rem}
+  button {background:#145950; color:white; border-radius:8px; min-height:44px; padding:.4rem .8rem; cursor:pointer}
+  ol {list-style:none; padding:0; margin:1rem 0}
+  li {padding:0}
+  figcaption {font-size:.9em; color:#365c60}
+</style>
+<script>
+  for (const player of document.querySelectorAll<HTMLElement>('.repair[data-player]')) {
+    const play = player.querySelector<HTMLButtonElement>('[data-play]')!;
+    const steps = player.querySelectorAll('li');
+    let stage = 0;
+    let timer: number | undefined;
+    function show(index: number) {
+      stage = index;
+      player.dataset.stage = String(stage);
+      steps.forEach((step,i) => step.hidden = i !== stage);
+    }
+    function pause() {
+      window.clearInterval(timer);
+      timer = undefined;
+      play.textContent = play.dataset.start!;
+    }
+    function start() {
+      pause();
+      play.textContent = play.dataset.pause!;
+      timer = window.setInterval(() => {
+        if (stage === steps.length - 1) pause();
+        else show(stage + 1);
+      }, 5000);
+    }
+    play.onclick = () => {
+      if (timer !== undefined) return pause();
+      if (stage === steps.length - 1) show(0);
+      start();
+    };
+    player.querySelector('[data-replay]')!.addEventListener('click', () => { show(0); start(); });
+    player.querySelector('[data-next]')!.addEventListener('click', () => { pause(); show((stage+1)%steps.length); });
+    show(0);
+    player.querySelector<HTMLElement>('.controls')!.hidden = false;
+  }
+</script>

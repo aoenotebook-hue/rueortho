@@ -272,3 +272,7 @@ article is for someone who does not yet know what is wrong.
 2. Set `lastReviewed` to today and `draft: false`.
 3. `npm run build` must pass.
 4. Commit as `content: add <slug> (th)`.
+
+### Fracture healing illustrations
+
+Use `<FractureRepair diagram />` for the blood supply diagram and `<FractureRepair />` for the four-stage comparison. Labels follow the page language. Playback starts on request. With scripting disabled all four explanations remain visible.
