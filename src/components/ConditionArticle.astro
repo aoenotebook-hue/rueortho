@@ -4,6 +4,7 @@ import { Image } from 'astro:assets';
 import Container from './Container.astro';
 import Prose from './Prose.astro';
 import ArticleContents from './ArticleContents.astro';
+import RedFlags from './mdx/RedFlags.astro';
 import Callout from './Callout.astro';
 import Card from './Card.astro';
 import RegionBadge from './RegionBadge.astro';
@@ -171,16 +172,8 @@ const jsonLd = {
     {overdue && <Callout type="warning">{tr('article.reviewOverdue')}</Callout>}
 
     {
-      !authorPlacedRedFlags &&
-        (entry.data.redFlags.length > 0 || entry.data.seeDoctorSoon.length > 0) && (
-        <Callout type="warning" title={tr('article.redFlagsTitle')}>
-          <p>{tr('article.redFlagsUrgent')}</p>
-          <ul class="m-0 list-disc ps-5">
-            {entry.data.redFlags.map((flag) => (
-              <li class="mt-1">{flag}</li>
-            ))}
-          </ul>
-        </Callout>
+      !authorPlacedRedFlags && (
+        <RedFlags flags={entry.data.redFlags} soon={entry.data.seeDoctorSoon} />
       )
     }
 
