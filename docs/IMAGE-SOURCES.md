@@ -473,11 +473,7 @@ placed where the article is silent. The authoritative list is
 | `src/assets/conditions/rotator-cuff-tear/stick-assisted-elevation.webp` | `Postoperative-care-RC/images/p2_1.jpg` | 61 KB |
 | `src/assets/conditions/rotator-cuff-tear/sleep-semi-reclined.webp` | `Postoperative-care-RC/images/sleep_position.jpg` | 49 KB |
 | `src/assets/conditions/rotator-cuff-tear/sleep-side-lying.webp` | `Postoperative-care-RC/images/side_sleeping.jpg` | 48 KB |
-| `src/assets/conditions/acl-injury/heel-prop.webp` | `Postoperative-care-ACLR/images/heel_prop.jpg` | 32 KB |
-| `src/assets/conditions/acl-injury/ice-and-elevation.webp` | `Postoperative-care-ACLR/images/swelling_ice.jpg` | 34 KB |
 | `src/assets/conditions/acl-injury/crutches.webp` | `Postoperative-care-ACLR/images/crutches_weightbearing.jpg` | 27 KB |
-| `src/assets/conditions/acl-injury/showering.webp` | `Postoperative-care-ACLR/images/showering.jpg` | 47 KB |
-| `src/assets/conditions/acl-injury/sleep-heel-on-pillow.webp` | `Postoperative-care-ACLR/images/positioning_sleep.jpg` | 32 KB |
 | `src/assets/conditions/acl-injury/desk-work.webp` | `Postoperative-care-ACLR/images/driving_activity.jpg` | 65 KB |
 | `src/assets/conditions/acl-injury/no-smoking.webp` | `Postoperative-care-ACLR/images/smoking_nicotine.jpg` | 18 KB |
 | `src/assets/conditions/osteoporosis/sit-to-stand-hold.webp` | `Osteoporosis-care/media/exercises/sit_to_stand_hold.jpg` | 36 KB |
@@ -600,6 +596,23 @@ place it as it is. It is on all six cards, credited to the ACL app.
 
 Placed in "What it is", in both languages. His own drawing of the torn ACL stays
 where it was.
+
+## The ACL care clips (2026-12-25)
+
+Ten-second AI-generated clips from the ACL app, copied verbatim, placed at the
+author's request in both languages. Each replaces the still of the same scene,
+which was deleted.
+
+| File | Source | Size |
+|---|---|---|
+| `public/media/acl-injury/heel-prop.mp4` | `Postoperative-care-ACLR/videos/heel_prop.mp4` | 497 KB |
+| `public/media/acl-injury/ice-and-elevation.mp4` | `Postoperative-care-ACLR/videos/swelling_ice.mp4` | 519 KB |
+| `public/media/acl-injury/showering.mp4` | `Postoperative-care-ACLR/videos/showering.mp4` | 518 KB |
+| `public/media/acl-injury/sleep-heel-on-pillow.mp4` | `Postoperative-care-ACLR/videos/positioning_sleep.mp4` | 399 KB |
+
+**Their posters are cut at 9 s, not at 20%** like the others: the clips end on
+the correct position, and at 20% the sleeping one still has the pillow near the
+knee. Do not run `make-video-posters.mjs --force` over them.
 
 ## The 2026-09-24 infographic posters
 

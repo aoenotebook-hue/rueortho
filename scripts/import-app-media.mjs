@@ -66,11 +66,7 @@ const images = [
   // acl-injury — the practical care sections, one picture per instruction it
   // shows. blood_clots.jpg (a cushion under the knee) and brace.jpg (hands on
   // the hinge beside "do not change the settings yourself") are left out.
-  ['Postoperative-care-ACLR/images/heel_prop.jpg', 'acl-injury', 'heel-prop'],
-  ['Postoperative-care-ACLR/images/swelling_ice.jpg', 'acl-injury', 'ice-and-elevation'],
   ['Postoperative-care-ACLR/images/crutches_weightbearing.jpg', 'acl-injury', 'crutches'],
-  ['Postoperative-care-ACLR/images/showering.jpg', 'acl-injury', 'showering'],
-  ['Postoperative-care-ACLR/images/positioning_sleep.jpg', 'acl-injury', 'sleep-heel-on-pillow'],
   ['Postoperative-care-ACLR/images/driving_activity.jpg', 'acl-injury', 'desk-work'],
   ['Postoperative-care-ACLR/images/smoking_nicotine.jpg', 'acl-injury', 'no-smoking'],
 
