@@ -187,6 +187,13 @@ const { numbered = true } = Astro.props;
     max-width: min(34rem, 100%);
   }
 
+  /* A clip's poster fills its frame, which carries its own cap in global.css.
+     Without this the figure cap above left a grey strip beside the poster on
+     a desktop. */
+  .prose figure .video-facade img {
+    max-width: none;
+  }
+
   /* A portrait photograph at 34rem is taller than a laptop screen; see
      Figure.astro. */
   .prose figure.figure-portrait img {
