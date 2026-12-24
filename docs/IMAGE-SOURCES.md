@@ -592,6 +592,15 @@ the leg to about the height of the other knee, where the three cards say
 "about a hand's width"; the author was shown that and ruled on 2026-09-23 to
 place it as it is. It is on all six cards, credited to the ACL app.
 
+## The ACL tear animation (2026-12-25)
+
+| File | Source | Size |
+|---|---|---|
+| `public/media/acl-injury/acl-tear.mp4` | `Postoperative-care-ACLR/videos/acl_anatomy.mp4`, copied verbatim. AI-generated for the app with the author's Google plan; he approved its anatomy on 2026-12-25 | 418 KB |
+
+Placed in "What it is", in both languages. His own drawing of the torn ACL stays
+where it was.
+
 ## The 2026-09-24 infographic posters
 
 The author uploaded **42 infographic posters** to `infographics/<collection>/`
