@@ -462,7 +462,7 @@ placed where the article is silent. The authoritative list is
 | `src/assets/conditions/frozen-shoulder/external-rotation-stretch.webp` | `Frozen-shoulder-care/media/fs-07-external-rotation-stretch.jpg` | 20 KB |
 | `src/assets/conditions/frozen-shoulder/towel-internal-rotation.webp` | `Frozen-shoulder-care/media/fs-09-towel-internal-rotation.jpg` | 18 KB |
 | `src/assets/conditions/frozen-shoulder/band-external-rotation.webp` | `Frozen-shoulder-care/media/fs-10-band-external-rotation.jpg` | 21 KB |
-| `src/assets/conditions/frozen-shoulder/band-internal-rotation.webp` | `Frozen-shoulder-care/media/fs-11-band-internal-rotation.jpg` | 27 KB |
+| `src/assets/conditions/frozen-shoulder/band-internal-rotation.webp` | `Frozen-shoulder-care/media/fs-11-band-internal-rotation.jpg` | 17 KB |
 | `src/assets/conditions/frozen-shoulder/band-row.webp` | `Frozen-shoulder-care/media/fs-12-band-row.jpg` | 16 KB |
 | `src/assets/conditions/frozen-shoulder/light-forward-raise.webp` | `Frozen-shoulder-care/media/fs-13-light-forward-raise.jpg` | 21 KB |
 | `src/assets/conditions/frozen-shoulder/loaded-carry.webp` | `Frozen-shoulder-care/media/fs-14-loaded-carry.jpg` | 19 KB |
@@ -510,13 +510,13 @@ placed where the article is silent. The authoritative list is
 | `public/media/frozen-shoulder/scapular-setting.mp4` | `Frozen-shoulder-care/media/fs-04-scapular-setting.mp4` | 985 KB |
 | `public/media/frozen-shoulder/wall-slide.mp4` | `Frozen-shoulder-care/media/fs-05-wall-slide.mp4` | 1865 KB |
 | `public/media/frozen-shoulder/stick-assisted-elevation.mp4` | `Frozen-shoulder-care/media/fs-06-stick-assisted-elevation.mp4` | 1278 KB |
-| `public/media/frozen-shoulder/external-rotation-stretch.mp4` | `Frozen-shoulder-care/media/fs-07-external-rotation-stretch.mp4` | 1176 KB |
+| `public/media/frozen-shoulder/external-rotation-stretch.mp4` | `Frozen-shoulder-care/media/fs-07-external-rotation-stretch.mp4` | 785 KB |
 | `public/media/frozen-shoulder/cross-body-stretch.mp4` | `Frozen-shoulder-care/media/fs-08-cross-body-stretch.mp4` | 1225 KB |
-| `public/media/frozen-shoulder/towel-internal-rotation.mp4` | `Frozen-shoulder-care/media/fs-09-towel-internal-rotation.mp4` | 1316 KB |
+| `public/media/frozen-shoulder/towel-internal-rotation.mp4` | `Frozen-shoulder-care/media/fs-09-towel-internal-rotation.mp4` | 835 KB |
 | `public/media/frozen-shoulder/band-external-rotation.mp4` | `Frozen-shoulder-care/media/fs-10-band-external-rotation.mp4` | 1270 KB |
 | `public/media/frozen-shoulder/band-internal-rotation.mp4` | `Frozen-shoulder-care/media/fs-11-band-internal-rotation.mp4` | 1322 KB |
-| `public/media/frozen-shoulder/band-row.mp4` | `Frozen-shoulder-care/media/fs-12-band-row.mp4` | 1175 KB |
-| `public/media/frozen-shoulder/light-forward-raise.mp4` | `Frozen-shoulder-care/media/fs-13-light-forward-raise.mp4` | 1193 KB |
+| `public/media/frozen-shoulder/band-row.mp4` | `Frozen-shoulder-care/media/fs-12-band-row.mp4` | 758 KB |
+| `public/media/frozen-shoulder/light-forward-raise.mp4` | `Frozen-shoulder-care/media/fs-13-light-forward-raise.mp4` | 874 KB |
 | `public/media/frozen-shoulder/loaded-carry.mp4` | `Frozen-shoulder-care/media/fs-14-loaded-carry.mp4` | 1508 KB |
 | `public/media/frozen-shoulder/sleep-back-supported.mp4` | `Frozen-shoulder-care/media/fs-sleep-01-back-supported.mp4` | 2324 KB |
 | `public/media/frozen-shoulder/sleep-side-lying.mp4` | `Frozen-shoulder-care/media/fs-sleep-02-side-lying-pillow.mp4` | 1959 KB |
@@ -728,3 +728,17 @@ Shared Thai and English assets, 20 December 2026. The two WebP files are in
 | bridging.webp | OpenAI image generation for this article, two examples of bone bridging, 960 × 720 | Generated for the site owner under OpenAI terms |
 | support.webp | OpenAI image generation for this article, patient calling for support, 960 × 720 | Generated for the site owner under OpenAI terms |
 | FractureRepair.astro | Original inline SVG blood supply diagram and staged healing animation created in this project | Project Apache-2.0 licence |
+
+## Repaired frozen shoulder clips
+
+December 2026. Five files were replaced with repaired versions from the
+author's frozen shoulder app (`Frozen-shoulder-care/media/`). No new footage.
+
+- `external-rotation-stretch.mp4`, `towel-internal-rotation.mp4`,
+  `band-row.mp4` and `light-forward-raise.mp4`: near the end a prop floated,
+  split or vanished, or the person stood idle. The good part is now looped to
+  10 seconds. This meant re-encoding, so the frames were looked at again, and
+  the re-encoded files no longer carry Google's C2PA credential. The originals
+  did.
+- `band-internal-rotation.webp`: the old picture showed the person twice. It is
+  now a frame from the matching clip.
