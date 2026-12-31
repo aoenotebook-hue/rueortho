@@ -515,9 +515,9 @@ placed where the article is silent. The authoritative list is
 | `public/media/frozen-shoulder/light-forward-raise.mp4` | `Frozen-shoulder-care/media/fs-13-light-forward-raise.mp4` | 874 KB |
 | `public/media/frozen-shoulder/loaded-carry.mp4` | `Frozen-shoulder-care/media/fs-14-loaded-carry.mp4` | 917 KB |
 | `public/media/frozen-shoulder/sleep-back-supported.mp4` | `Frozen-shoulder-care/media/fs-sleep-01-back-supported.mp4` | 2324 KB |
-| `public/media/frozen-shoulder/sleep-side-lying.mp4` | `Frozen-shoulder-care/media/fs-sleep-02-side-lying-pillow.mp4` | 1959 KB |
+| `public/media/frozen-shoulder/sleep-side-lying.mp4` | `Frozen-shoulder-care/media/fs-sleep-02-side-lying-pillow.mp4` | 866 KB |
 | `public/media/frozen-shoulder/sleep-propped-upright.mp4` | `Frozen-shoulder-care/media/fs-sleep-03-propped-upright.mp4` | 2168 KB |
-| `public/media/frozen-shoulder/sleep-night-waking.mp4` | `Frozen-shoulder-care/media/fs-sleep-04-night-waking-mobility.mp4` | 1610 KB |
+| `public/media/frozen-shoulder/sleep-night-waking.mp4` | `Frozen-shoulder-care/media/fs-sleep-04-night-waking-mobility.mp4` | 1003 KB |
 | `public/media/frozen-shoulder/ice-or-heat.mp4` | `Frozen-shoulder-care/media/fs-selfcare-01-ice-or-heat.mp4` | 1367 KB |
 | `public/media/frozen-shoulder/getting-dressed.mp4` | `Frozen-shoulder-care/media/fs-selfcare-03-getting-dressed.mp4` | 1785 KB |
 | `public/media/frozen-shoulder/showering.mp4` | `Frozen-shoulder-care/media/fs-selfcare-04-showering.mp4` | 1352 KB |
@@ -780,6 +780,11 @@ commit history records his approval of the anatomy.
 
 The pictures are in `src/assets/conditions/frozen-shoulder/`, the clips in
 `public/media/frozen-shoulder/`.
+
+`four-stages.mp4` is `fs-about-anatomy.mp4` in the app: the normal and four
+stage pictures blended into one another. No new footage. `sleep-side-lying.mp4`
+and `sleep-night-waking.mp4` were re-cut from the author's own clips, because
+the pyjama sleeves changed length part way through.
 
 `stage-3.webp` was retouched: the Gemini original had open slits in the capsule
 near the socket that could be read as tears. They are covered with fibre

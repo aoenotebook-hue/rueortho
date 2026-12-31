@@ -6,6 +6,7 @@ import frozenBandRow from '../assets/conditions/frozen-shoulder/band-row.webp';
 import frozenCrossBodyStretch from '/public/media/frozen-shoulder/cross-body-stretch.poster.webp';
 import frozenExternalRotationStretch from '../assets/conditions/frozen-shoulder/external-rotation-stretch.webp';
 import frozenFingerWalk from '/public/media/frozen-shoulder/finger-walk.poster.webp';
+import frozenFourStages from '/public/media/frozen-shoulder/four-stages.poster.webp';
 import frozenGettingDressed from '/public/media/frozen-shoulder/getting-dressed.poster.webp';
 import frozenIceOrHeat from '/public/media/frozen-shoulder/ice-or-heat.poster.webp';
 import frozenLightForwardRaise from '../assets/conditions/frozen-shoulder/light-forward-raise.webp';
@@ -79,6 +80,7 @@ const posters: Record<string, ImageMetadata> = {
   '/media/frozen-shoulder/cross-body-stretch.mp4': frozenCrossBodyStretch,
   '/media/frozen-shoulder/external-rotation-stretch.mp4': frozenExternalRotationStretch,
   '/media/frozen-shoulder/finger-walk.mp4': frozenFingerWalk,
+  '/media/frozen-shoulder/four-stages.mp4': frozenFourStages,
   '/media/frozen-shoulder/getting-dressed.mp4': frozenGettingDressed,
   '/media/frozen-shoulder/ice-or-heat.mp4': frozenIceOrHeat,
   '/media/frozen-shoulder/light-forward-raise.mp4': frozenLightForwardRaise,
