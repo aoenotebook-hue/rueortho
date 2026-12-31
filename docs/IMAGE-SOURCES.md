@@ -780,3 +780,7 @@ commit history records his approval of the anatomy.
 
 The pictures are in `src/assets/conditions/frozen-shoulder/`, the clips in
 `public/media/frozen-shoulder/`.
+
+`stage-3.webp` was retouched: the Gemini original had open slits in the capsule
+near the socket that could be read as tears. They are covered with fibre
+texture from the same capsule; nothing else in the picture changed.
