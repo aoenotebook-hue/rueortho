@@ -544,6 +544,62 @@ The earlier table above is the 2026-09-08 import as it was. Where a row appears
 in both, this one is current. `rotator-cuff-tear/passive-forward-elevation.mp4`
 is the one clip still from the first import — see below.
 
+### Osteoporosis: the photographic set, 2026-12-31
+
+The author replaced every drawn picture and clip in the osteoporosis app with
+one photographic, AI-generated set, approved it there, and asked for the same
+files here. For the osteoporosis article this table replaces the rows above.
+The stills were looked at on a contact sheet and the clips as frames across
+their length, and every `alt` and clip description was rewritten to match.
+
+- Chin tuck and shoulder blade squeeze went back to a still only: the clips
+  made for them did not show the movement correctly.
+- `osteoporosis-anatomy.jpg` gave way to the bone loss clip, which shows the
+  same comparison.
+- Teriparatide is now shown in the thigh, and romosozumab in the upper arm.
+
+| On the site | From | Size |
+|---|---|--:|
+| `src/assets/conditions/osteoporosis/sit-to-stand-hold.webp` | `Osteoporosis-care/media/exercises/sit_to_stand_hold.jpg` | 37 KB |
+| `src/assets/conditions/osteoporosis/standing-marching.webp` | `Osteoporosis-care/media/exercises/standing_marching.jpg` | 36 KB |
+| `src/assets/conditions/osteoporosis/weight-shifts.webp` | `Osteoporosis-care/media/exercises/weight_shifts.jpg` | 33 KB |
+| `src/assets/conditions/osteoporosis/tandem-stand.webp` | `Osteoporosis-care/media/exercises/tandem_stand.jpg` | 28 KB |
+| `src/assets/conditions/osteoporosis/heel-raises.webp` | `Osteoporosis-care/media/exercises/heel_raises.jpg` | 30 KB |
+| `src/assets/conditions/osteoporosis/wall-pushups.webp` | `Osteoporosis-care/media/exercises/wall_pushups.jpg` | 22 KB |
+| `src/assets/conditions/osteoporosis/hip-hinge.webp` | `Osteoporosis-care/media/exercises/hip_hinge.jpg` | 21 KB |
+| `src/assets/conditions/osteoporosis/chin-tuck.webp` | `Osteoporosis-care/media/exercises/chin_tuck.jpg` | 56 KB |
+| `src/assets/conditions/osteoporosis/scapular-squeeze.webp` | `Osteoporosis-care/media/exercises/scapular_squeeze.jpg` | 48 KB |
+| `src/assets/conditions/osteoporosis/safe-pickup.webp` | `Osteoporosis-care/media/exercises/safe_pickup.jpg` | 38 KB |
+| `src/assets/conditions/osteoporosis/food-calcium.webp` | `Osteoporosis-care/media/selfcare/food_calcium.jpg` | 78 KB |
+| `src/assets/conditions/osteoporosis/food-vitamin-d.webp` | `Osteoporosis-care/media/selfcare/food_vitamin_d.jpg` | 127 KB |
+| `src/assets/conditions/osteoporosis/safety-bedroom.webp` | `Osteoporosis-care/media/selfcare/safety_bedroom.jpg` | 34 KB |
+| `src/assets/conditions/osteoporosis/safety-bathroom.webp` | `Osteoporosis-care/media/selfcare/safety_bathroom.jpg` | 33 KB |
+| `src/assets/conditions/osteoporosis/safety-stairs.webp` | `Osteoporosis-care/media/selfcare/safety_stairs.jpg` | 31 KB |
+| `src/assets/conditions/osteoporosis/safety-kitchen.webp` | `Osteoporosis-care/media/selfcare/safety_kitchen.jpg` | 31 KB |
+| `src/assets/conditions/osteoporosis/safety-outdoors.webp` | `Osteoporosis-care/media/selfcare/safety_outdoors.jpg` | 107 KB |
+| `src/assets/conditions/osteoporosis/test-chair-stand.webp` | `Osteoporosis-care/media/selfcare/test_chair_stand.jpg` | 33 KB |
+| `src/assets/conditions/osteoporosis/test-tug.webp` | `Osteoporosis-care/media/selfcare/test_tug.jpg` | 30 KB |
+| `src/assets/conditions/osteoporosis/med-oral-bisphosphonate.webp` | `Osteoporosis-care/media/selfcare/med_oral_bisphosphonate.jpg` | 38 KB |
+| `src/assets/conditions/osteoporosis/med-zoledronate.webp` | `Osteoporosis-care/media/selfcare/med_zoledronate.jpg` | 42 KB |
+| `src/assets/conditions/osteoporosis/med-denosumab.webp` | `Osteoporosis-care/media/selfcare/med_denosumab.jpg` | 50 KB |
+| `src/assets/conditions/osteoporosis/med-teriparatide.webp` | `Osteoporosis-care/media/selfcare/med_teriparatide.jpg` | 39 KB |
+| `src/assets/conditions/osteoporosis/med-romosozumab.webp` | `Osteoporosis-care/media/selfcare/med_romosozumab.jpg` | 52 KB |
+| `public/media/osteoporosis/heel-raises.mp4` | `Osteoporosis-care/media/exercises/heel_raises.mp4` | 473 KB |
+| `public/media/osteoporosis/hip-hinge.mp4` | `Osteoporosis-care/media/exercises/hip_hinge.mp4` | 590 KB |
+| `public/media/osteoporosis/safe-pickup.mp4` | `Osteoporosis-care/media/exercises/safe_pickup.mp4` | 714 KB |
+| `public/media/osteoporosis/sit-to-stand-hold.mp4` | `Osteoporosis-care/media/exercises/sit_to_stand_hold.mp4` | 751 KB |
+| `public/media/osteoporosis/tandem-stand.mp4` | `Osteoporosis-care/media/exercises/tandem_stand.mp4` | 519 KB |
+| `public/media/osteoporosis/wall-pushups.mp4` | `Osteoporosis-care/media/exercises/wall_pushups.mp4` | 567 KB |
+| `public/media/osteoporosis/weight-shifts.mp4` | `Osteoporosis-care/media/exercises/weight_shifts.mp4` | 662 KB |
+| `public/media/osteoporosis/anat-bone-loss.mp4` | `Osteoporosis-care/media/anatomy/anat_bone_loss.mp4` | 576 KB |
+| `public/media/osteoporosis/anat-spine-fracture.mp4` | `Osteoporosis-care/media/anatomy/anat_spine_fracture.mp4` | 447 KB |
+| `public/media/osteoporosis/anat-hip-fracture.mp4` | `Osteoporosis-care/media/anatomy/anat_hip_fracture.mp4` | 451 KB |
+| `public/media/osteoporosis/anat-dxa-scan.mp4` | `Osteoporosis-care/media/anatomy/anat_dxa_scan.mp4` | 361 KB |
+| `public/media/osteoporosis/anat-calcium-absorption.mp4` | `Osteoporosis-care/media/anatomy/anat_calcium_absorption.mp4` | 592 KB |
+| `public/media/osteoporosis/anat-slow-breakdown.mp4` | `Osteoporosis-care/media/anatomy/anat_slow_breakdown.mp4` | 447 KB |
+| `public/media/osteoporosis/anat-build-bone.mp4` | `Osteoporosis-care/media/anatomy/anat_build_bone.mp4` | 418 KB |
+| `public/media/osteoporosis/anat-muscle-support.mp4` | `Osteoporosis-care/media/anatomy/anat_muscle_support.mp4` | 467 KB |
+
 ### Looked at and left out, and why
 
 - **`Osteoporosis-care/media/meds/*.jpg` (seven files).** Drug boxes with real

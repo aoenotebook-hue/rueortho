@@ -25,11 +25,20 @@ import frozenSleepSideLying from '/public/media/frozen-shoulder/sleep-side-lying
 import frozenStickAssistedElevation from '../assets/conditions/frozen-shoulder/stick-assisted-elevation.webp';
 import frozenTowelInternalRotation from '../assets/conditions/frozen-shoulder/towel-internal-rotation.webp';
 import frozenWallSlide from '/public/media/frozen-shoulder/wall-slide.poster.webp';
-import osteoporosisChinTuck from '../assets/conditions/osteoporosis/chin-tuck.webp';
+import osteoporosisAnatBoneLoss from '/public/media/osteoporosis/anat-bone-loss.poster.webp';
+import osteoporosisAnatBuildBone from '/public/media/osteoporosis/anat-build-bone.poster.webp';
+import osteoporosisAnatCalciumAbsorption from '/public/media/osteoporosis/anat-calcium-absorption.poster.webp';
+import osteoporosisAnatDxaScan from '/public/media/osteoporosis/anat-dxa-scan.poster.webp';
+import osteoporosisAnatHipFracture from '/public/media/osteoporosis/anat-hip-fracture.poster.webp';
+import osteoporosisAnatMuscleSupport from '/public/media/osteoporosis/anat-muscle-support.poster.webp';
+import osteoporosisAnatSlowBreakdown from '/public/media/osteoporosis/anat-slow-breakdown.poster.webp';
+import osteoporosisAnatSpineFracture from '/public/media/osteoporosis/anat-spine-fracture.poster.webp';
+import osteoporosisHeelRaises from '../assets/conditions/osteoporosis/heel-raises.webp';
 import osteoporosisHipHinge from '../assets/conditions/osteoporosis/hip-hinge.webp';
 import osteoporosisSafePickup from '../assets/conditions/osteoporosis/safe-pickup.webp';
-import osteoporosisScapularSqueeze from '../assets/conditions/osteoporosis/scapular-squeeze.webp';
 import osteoporosisSitToStandHold from '../assets/conditions/osteoporosis/sit-to-stand-hold.webp';
+import osteoporosisTandemStand from '../assets/conditions/osteoporosis/tandem-stand.webp';
+import osteoporosisWallPushups from '../assets/conditions/osteoporosis/wall-pushups.webp';
 import osteoporosisWeightShifts from '../assets/conditions/osteoporosis/weight-shifts.webp';
 import rotatorActivityPrecautions from '/public/media/rotator-cuff-tear/activity-precautions.poster.webp';
 import rotatorGettingDressed from '/public/media/rotator-cuff-tear/getting-dressed.poster.webp';
@@ -103,11 +112,20 @@ const posters: Record<string, ImageMetadata> = {
   '/media/frozen-shoulder/stick-assisted-elevation.mp4': frozenStickAssistedElevation,
   '/media/frozen-shoulder/towel-internal-rotation.mp4': frozenTowelInternalRotation,
   '/media/frozen-shoulder/wall-slide.mp4': frozenWallSlide,
-  '/media/osteoporosis/chin-tuck.mp4': osteoporosisChinTuck,
+  '/media/osteoporosis/anat-bone-loss.mp4': osteoporosisAnatBoneLoss,
+  '/media/osteoporosis/anat-build-bone.mp4': osteoporosisAnatBuildBone,
+  '/media/osteoporosis/anat-calcium-absorption.mp4': osteoporosisAnatCalciumAbsorption,
+  '/media/osteoporosis/anat-dxa-scan.mp4': osteoporosisAnatDxaScan,
+  '/media/osteoporosis/anat-hip-fracture.mp4': osteoporosisAnatHipFracture,
+  '/media/osteoporosis/anat-muscle-support.mp4': osteoporosisAnatMuscleSupport,
+  '/media/osteoporosis/anat-slow-breakdown.mp4': osteoporosisAnatSlowBreakdown,
+  '/media/osteoporosis/anat-spine-fracture.mp4': osteoporosisAnatSpineFracture,
+  '/media/osteoporosis/heel-raises.mp4': osteoporosisHeelRaises,
   '/media/osteoporosis/hip-hinge.mp4': osteoporosisHipHinge,
   '/media/osteoporosis/safe-pickup.mp4': osteoporosisSafePickup,
-  '/media/osteoporosis/scapular-squeeze.mp4': osteoporosisScapularSqueeze,
   '/media/osteoporosis/sit-to-stand-hold.mp4': osteoporosisSitToStandHold,
+  '/media/osteoporosis/tandem-stand.mp4': osteoporosisTandemStand,
+  '/media/osteoporosis/wall-pushups.mp4': osteoporosisWallPushups,
   '/media/osteoporosis/weight-shifts.mp4': osteoporosisWeightShifts,
   '/media/rotator-cuff-tear/activity-precautions.mp4': rotatorActivityPrecautions,
   '/media/rotator-cuff-tear/getting-dressed.mp4': rotatorGettingDressed,

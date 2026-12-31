@@ -74,7 +74,6 @@ import medZoledronate from '../../../assets/conditions/osteoporosis/med-zoledron
 import medDenosumab from '../../../assets/conditions/osteoporosis/med-denosumab.webp';
 import medTeriparatide from '../../../assets/conditions/osteoporosis/med-teriparatide.webp';
 import medRomosozumab from '../../../assets/conditions/osteoporosis/med-romosozumab.webp';
-import anatomyImage from '../../../assets/conditions/osteoporosis/osteoporosis-anatomy.jpg';
 import careImage from '../../../assets/conditions/osteoporosis/osteoporosis-care.jpg';
 
 <KeyFacts>
@@ -97,10 +96,11 @@ Two words get used. **Thinning bone** (osteopenia) means it has started but has 
 Looking after yourself steadily lowers the chance of falls and breaks a great deal. It does not mean a break can never happen, and it does not make your bones young again. The aim is to stay as strong as you can and carry on with normal life.
 </Callout>
 
-<Figure
-  src={anatomyImage}
-  alt="Two circles comparing the inside of bone: on the left a dense, thick lattice; on the right a thinner lattice with wider gaps, picked out in red. A single vertebra sits above, between the two"
-  caption="A thinner, wider-spaced scaffold inside the bone is what lets a small force break it."
+<Video
+  src="/media/osteoporosis/anat-bone-loss.mp4"
+  title="What osteoporosis does inside bone"
+  description="Two cubes of bone side by side. The left one is a dense mesh and stays as it is. In the right one the strands are thinner with wider gaps, and small pieces break off and fall below it."
+  caption="Simulated picture: healthy bone is a dense mesh inside. In osteoporosis the strands thin and break apart."
 />
 
 ## Symptoms
@@ -112,6 +112,13 @@ Osteoporosis is often called a silent disease, because thinning bone does not hu
 - **Breaking a bone in a small fall** — falling from standing and breaking a wrist, or a hip. This is called a fragility fracture and it is the clearest sign of all.
 
 A collapsed bone in the spine does not always hurt in an obvious way. Some people find out only because they have lost height, or from an X-ray taken for another reason.
+
+<Video
+  src="/media/osteoporosis/anat-spine-fracture.mp4"
+  title="How a weak spine bone collapses"
+  description="A short column of spine bones seen from the side. One bone near the top is squashed down at the front, and the column above it tips forward."
+  caption="Simulated picture: a weakened spine bone can collapse, which rounds the back and makes you shorter."
+/>
 
 ## Causes and risk factors
 
@@ -155,6 +162,13 @@ The diagnosis is based on two things only: your bone scan result, and whether yo
 
 Called a DXA, it is a very low-dose X-ray of the hip and spine. It takes a few minutes, does not hurt, and needs no preparation. The result is a number called the T-score.
 
+<Video
+  src="/media/osteoporosis/anat-dxa-scan.mp4"
+  title="Having a bone density scan"
+  description="An older woman lies on her back on a padded table with her lower legs resting on a block. The scanner arm is above her, and a member of staff sits at a computer behind."
+  caption="Simulated picture: you lie still while the scanner arm passes above you. It does not hurt."
+/>
+
 The T-score is a number that says how solid your bones are, compared with a healthy young adult.
 
 | T-score | What it means |
@@ -196,7 +210,7 @@ Your body needs calcium every day, and many everyday Thai foods are rich in it.
 
 <Figure
   src={foodCalcium}
-  alt="Calcium-rich Thai foods arranged together — milk, small whole fish, tofu, black sesame and dark leafy greens"
+  alt="Calcium-rich foods seen from above: milk, yoghurt, firm tofu, small dried fish, dried shrimp, fish with soft bones, sesame and dark leafy greens"
   caption="Many everyday Thai foods are rich in calcium, without reaching for a supplement."
 />
 
@@ -211,8 +225,15 @@ Vitamin D is what lets your body take in calcium. Without it, no amount of calci
 
 <Figure
   src={foodVitaminD}
-  alt="Sources of vitamin D laid out on a table — salmon, mackerel, egg yolks and sun-dried mushrooms"
+  alt="Two pictures side by side: an older woman in a sun hat sits on a garden bench, and a table holds salmon, mackerel, eggs and mushrooms"
   caption="Gentle sunlight is still the most important source; food is the top-up."
+/>
+
+<Video
+  src="/media/osteoporosis/anat-calcium-absorption.mp4"
+  title="How vitamin D helps the body take in calcium"
+  description="A cut through the lining of the gut, which is folded into finger shapes. White calcium grains move down between two folds, past yellow grains of vitamin D, towards the small blood vessels underneath."
+  caption="Simulated picture: vitamin D helps the gut take calcium into the blood, which carries it to the bones."
 />
 
 #### What to cut down
@@ -241,35 +262,49 @@ Medicine for thin bones really does lower the chance of a break, but only if you
 | Teriparatide | Stimulates the body to build new bone; used at very high fracture risk | You have had bone cancer or radiation to the bone, high blood calcium, or kidney stones |
 | Romosozumab | Builds new bone and reduces breakdown at once, as a 12-month course | You have had a heart attack, angina or a stroke |
 
+<Video
+  src="/media/osteoporosis/anat-slow-breakdown.mp4"
+  title="Medicines that slow bone breakdown"
+  description="Close up on a strand of bone. A large round cell sits in a hollow it has dissolved, with two more cells resting on the surface nearby. The hollow stays about the same size."
+  caption="Simulated picture: bisphosphonates and denosumab slow the cells that dissolve bone, so less bone is lost."
+/>
+
+<Video
+  src="/media/osteoporosis/anat-build-bone.mp4"
+  title="Medicines that build new bone"
+  description="Close up on the mesh inside bone. A row of small cells lies along one strand, and a layer of new bone forms beneath them."
+  caption="Simulated picture: teriparatide and romosozumab help the bone-building cells lay down new bone."
+/>
+
 <div class="figure-grid">
 
 <Figure
   src={medOralBisphosphonate}
-  alt="An older woman sits at a table holding a tablet, with a full glass of water in front of her and a clock on the wall behind"
+  alt="An older woman sits upright at a table holding a tablet, with a full glass of plain water in front of her"
   caption="Oral bisphosphonate — a tablet, taken at home."
 />
 
 <Figure
   src={medZoledronate}
-  alt="An older man sits reading in a reclining chair with a drip running into his arm, while a nurse checks the bag"
+  alt="An older man rests in a reclining chair with a drip running into his arm, while a nurse stands beside the drip bag"
   caption="Zoledronate — a drip into a vein, at hospital."
 />
 
 <Figure
   src={medDenosumab}
-  alt="A nurse gives an older woman an injection in the upper arm"
+  alt="A nurse gives an older woman an injection in the outer upper arm"
   caption="Denosumab — an injection under the skin, at hospital."
 />
 
 <Figure
   src={medTeriparatide}
-  alt="An older woman sitting at her kitchen table injects herself in the stomach with an injection pen"
+  alt="An older woman sitting at home injects herself in the front of the thigh with an injection pen"
   caption="Teriparatide — an injection pen, self-injected at home."
 />
 
 <Figure
   src={medRomosozumab}
-  alt="A nurse gives an older woman an injection in the stomach"
+  alt="A nurse gives an older woman an injection in the outer upper arm, with a tray beside them"
   caption="Romosozumab — an injection under the skin, at hospital."
 />
 
@@ -288,6 +323,13 @@ Always tell your dentist you take this medicine. Have any dental problems treate
 Osteoporosis itself is not treated surgically. Surgery comes in **once a bone has broken** — fixing or replacing a broken hip, or in selected people injecting cement into a collapsed bone in the spine when the pain cannot be managed any other way.
 
 Just as important as the operation: **after a break, treatment for the osteoporosis needs to start**, because someone who has broken one bone is at high risk of breaking another.
+
+<Video
+  src="/media/osteoporosis/anat-hip-fracture.mp4"
+  title="Where a weak hip breaks"
+  description="The hip joint and pelvis seen from the front. A crack opens across the narrow neck of the thigh bone, just below the ball of the joint."
+  caption="Simulated picture: a fall can break a weakened hip bone at its narrow neck."
+/>
 
 <Figure
   src={careImage}
@@ -311,8 +353,8 @@ Avoid sit-ups, straight-leg toe touches, forceful twisting and lifting heavy thi
   reps="10 times"
   image={sitToStandHold}
   video="/media/osteoporosis/sit-to-stand-hold.mp4"
-  videoDescription="Close up on a chair with armrests: the person pushes down on both armrests to stand up, then lowers back to sitting with the hands still on them."
-  imageAlt="An older adult sits at the front of a chair holding both armrests and leans forward to stand up"
+  videoDescription="An older woman pushes down on both armrests to stand up, stands tall, then reaches back for the armrests and lowers herself to sitting."
+  imageAlt="An older woman pushes up from a chair with both hands on the armrests, leaning forward slightly"
 >
 Sit at the front of the chair with feet hip-width apart. Hold the armrests or a table, lean forward slightly, stand up slowly, then lower yourself back down under control.
 </ExerciseCard>
@@ -321,7 +363,7 @@ Sit at the front of the chair with feet hip-width apart. Hold the armrests or a 
   title="Standing marching"
   reps="10 times each side"
   image={standingMarching}
-  imageAlt="An older adult stands behind a chair holding its back with both hands and lifts one knee to hip height"
+  imageAlt="An older man stands behind a chair holding its back with both hands and lifts one knee to hip height"
 >
 Stand behind the chair holding the back with both hands. Slowly lift one knee then the other, as high as is comfortable. Keep your body upright and breathe normally.
 </ExerciseCard>
@@ -332,8 +374,8 @@ Stand behind the chair holding the back with both hands. Slowly lift one knee th
   hold="hold 3 seconds"
   image={weightShifts}
   video="/media/osteoporosis/weight-shifts.mp4"
-  videoDescription="Seen from behind, the person holds the back of a chair and slowly shifts the weight from one foot to the other."
-  imageAlt="An older adult stands holding a chair with feet shoulder-width apart, shifting weight onto one leg"
+  videoDescription="Seen from behind, an older woman holds the back of a chair and slowly shifts her weight from one foot to the other."
+  imageAlt="Seen from behind, an older woman holds a chair back with both hands and shifts her weight onto one leg, the other heel lifting"
 >
 Stand holding the chair with feet shoulder-width apart. Slowly shift your weight onto the left leg until the right foot feels light, hold for 3 seconds, then swap sides.
 </ExerciseCard>
@@ -343,12 +385,21 @@ Stand holding the chair with feet shoulder-width apart. Slowly shift your weight
   sets="3 times"
   hold="hold 10 seconds"
   image={tandemStand}
-  imageAlt="An older adult stands side-on to a wall with one heel placed directly in front of the other toes, arms held out slightly"
+  video="/media/osteoporosis/tandem-stand.mp4"
+  videoDescription="An older woman stands with one foot directly in front of the other, one hand on the wall and the other arm held out, and keeps steady."
+  imageAlt="An older woman stands beside a wall with one hand on it and the other arm held out, one heel directly in front of the other toes"
 >
 Stand side-on to the wall and place one heel directly in front of the other toes, in a straight line. Hold your arms out slightly for balance, hold for 10 seconds, then change which foot is in front.
 </ExerciseCard>
 
 ### Strength
+
+<Video
+  src="/media/osteoporosis/anat-muscle-support.mp4"
+  title="Muscles that protect the hip"
+  description="An older woman stands holding a chair back, with the bones and muscles of the hip and thigh drawn over her leg. The buttock and thigh muscles tighten and relax around the bone."
+  caption="Simulated picture: strong hip and thigh muscles support the bones and keep you steady."
+/>
 
 <ExerciseCard
   title="Heel raises"
@@ -356,7 +407,9 @@ Stand side-on to the wall and place one heel directly in front of the other toes
   reps="15 times"
   hold="hold 2 seconds"
   image={heelRaises}
-  imageAlt="An older adult holds a chair back and rises up onto the toes with both heels off the floor"
+  video="/media/osteoporosis/heel-raises.mp4"
+  videoDescription="Seen from the side, an older woman holds a chair back, lowers her heels to the floor, then slowly rises onto her toes again."
+  imageAlt="An older woman holds a chair back and rises onto her toes with both heels off the floor"
 >
 Hold the chair back and slowly rise up onto your toes as high as you comfortably can. Hold for 2 seconds, then lower your heels back to the floor slowly.
 </ExerciseCard>
@@ -366,7 +419,9 @@ Hold the chair back and slowly rise up onto your toes as high as you comfortably
   sets="2 rounds"
   reps="10 times"
   image={wallPushups}
-  imageAlt="An older adult faces a wall with palms at shoulder height, bending the elbows to bring the body towards the wall"
+  video="/media/osteoporosis/wall-pushups.mp4"
+  videoDescription="Seen from the side, an older man bends his elbows to bring his straight body towards the wall, then pushes back."
+  imageAlt="An older man faces a wall with palms at shoulder height, bending the elbows to bring his straight body towards the wall"
 >
 Face the wall about an arm's length away with palms on the wall at shoulder height. Bend your elbows to bring your body towards the wall, keeping it straight, then push back.
 </ExerciseCard>
@@ -378,8 +433,8 @@ Face the wall about an arm's length away with palms on the wall at shoulder heig
   reps="10 times"
   image={hipHinge}
   video="/media/osteoporosis/hip-hinge.mp4"
-  videoDescription="Seen from the side, the person bends forward from the hips with the back kept straight and the hands sliding towards the knees, then stands tall again."
-  imageAlt="An older adult pushes the hips backwards with knees slightly bent, keeping the back straight like a ruler"
+  videoDescription="Seen from the side, an older man stands tall from a forward bend, then bends forward from the hips again with his back straight and his hands sliding down his thighs."
+  imageAlt="An older man bends forward from the hips with his back straight, knees slightly bent and hands on his thighs"
 >
 Stand with feet hip-width apart and gently tighten your stomach. Push your hips backwards and bend the knees slightly, keeping your back straight like a ruler, then stand up using your hip muscles.
 </ExerciseCard>
@@ -390,9 +445,7 @@ Stand with feet hip-width apart and gently tighten your stomach. Push your hips 
   reps="10 times"
   hold="hold 5 seconds"
   image={chinTuck}
-  video="/media/osteoporosis/chin-tuck.mp4"
-  videoDescription="Seen from the side, the person draws the head straight back so the chin tucks in without tipping down, holds, then relaxes."
-  imageAlt="An older adult sits tall looking straight ahead and gently draws the chin back towards the neck"
+  imageAlt="Close up of an older man from the side, looking straight ahead with his chin drawn gently back"
 >
 Sit or stand tall looking straight ahead. Gently draw your chin back towards your neck, making a double chin, hold for 5 seconds, then release. Do not tip your head up or down.
 </ExerciseCard>
@@ -403,9 +456,7 @@ Sit or stand tall looking straight ahead. Gently draw your chin back towards you
   reps="10 times"
   hold="hold 5 seconds"
   image={scapularSqueeze}
-  video="/media/osteoporosis/scapular-squeeze.mp4"
-  videoDescription="Seen from behind, the person draws both shoulder blades together and down, holds, then lets them go."
-  imageAlt="An older adult sits tall with arms by the sides, squeezing both shoulder blades together"
+  imageAlt="An older woman seen from behind with her arms by her sides; the shoulder blades and the muscles between them are drawn over her back"
 >
 Sit or stand tall with arms by your sides. Squeeze your shoulder blades together as if holding a pencil between them, hold 5 seconds, then release. Keep your shoulders down, not shrugged.
 </ExerciseCard>
@@ -415,8 +466,8 @@ Sit or stand tall with arms by your sides. Squeeze your shoulder blades together
   reps="practise 5 times"
   image={safePickup}
   video="/media/osteoporosis/safe-pickup.mp4"
-  videoDescription="Beside a chair, the person goes down on one knee with the back straight, picks a cloth up from the floor, and rises to standing holding it."
-  imageAlt="An older adult kneels on one knee to pick an object off the floor, back straight and one hand braced on the thigh"
+  videoDescription="An older woman kneels on one knee holding a cloth, one hand on her front thigh. She pushes up with her legs, keeping her back straight, and stands holding the cloth."
+  imageAlt="An older woman kneels on one knee holding a cloth she has picked up, back straight and one hand braced on her thigh"
 >
 Get as close to the object as you can. Bend your knees or kneel on one knee, keeping your back straight, and support yourself with a hand on your thigh or furniture. Pick the item up and push up with your legs. **Never bend and twist your back while lifting.**
 </ExerciseCard>
@@ -433,7 +484,7 @@ Always have someone with you, put the chair against a wall, and stop at once if 
 
 <Figure
   src={testChairStand}
-  alt="An older adult performs the chair stand test on a chair placed against a wall, arms crossed, with someone standing nearby"
+  alt="An older woman with her arms crossed rises from a chair placed against a wall, while a younger woman stands beside her timing on a phone"
   caption="Always put the chair against a wall, and have someone with you while you test."
 />
 
@@ -455,7 +506,7 @@ Stronger bone only helps if you stay on your feet, so preventing falls carries a
 
 <Figure
   src={safetyBedroom}
-  alt="A bedroom with a lamp on the bedside table, a clear floor from the bed to the door, and slippers beside the bed"
+  alt="A bedroom with a lit lamp on the bedside table, a clear floor from the bed to the open door, and shoes beside the bed"
   caption="A light within reach, and a clear path from the bed."
 />
 
@@ -463,7 +514,7 @@ Stronger bone only helps if you stay on your feet, so preventing falls carries a
 
 <Figure
   src={safetyBathroom}
-  alt="A bathroom fitted with grab rails beside the toilet and in the shower, with a non-slip mat on the floor"
+  alt="A bathroom with grab rails beside the toilet and in the shower, a shower stool, and a non-slip mat on the floor"
   caption="Grab rails and a non-slip mat are the two to fit before anything else."
 />
 
@@ -471,7 +522,7 @@ Stronger bone only helps if you stay on your feet, so preventing falls carries a
 
 <Figure
   src={safetyStairs}
-  alt="A staircase with a handrail running its full length, contrasting tape on the step edges, and good lighting"
+  alt="A staircase with handrails on both sides, dark strips along the step edges, and a light switch on the wall"
   caption="A handrail, visible step edges and light are the three things that cut falls on stairs."
 />
 
@@ -479,7 +530,7 @@ Stronger bone only helps if you stay on your feet, so preventing falls carries a
 
 <Figure
   src={safetyKitchen}
-  alt="A kitchen with everyday pots and dishes on open shelves at waist to shoulder height, a table and chairs, and a clear floor"
+  alt="A kitchen with everyday pots, bowls and a rice cooker on the worktop at waist height, a non-slip mat by the sink, and a clear floor"
   caption="Everyday things kept between waist and shoulder height."
 />
 
@@ -487,7 +538,7 @@ Stronger bone only helps if you stay on your feet, so preventing falls carries a
 
 <Figure
   src={safetyOutdoors}
-  alt="An older woman walks up the front steps of a house holding a handrail, on a clear path with nothing lying at the door"
+  alt="An older woman stands at the front steps of a house holding the handrail, with pale strips marking the step edges and nothing lying in the way"
   caption="A clear entrance, with the change in level easy to see."
 />
 

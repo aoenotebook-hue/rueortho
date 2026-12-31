@@ -3,7 +3,7 @@
  * apps (`_sources/`, git-ignored). It is kept in the repo so the import can be
  * re-run and audited, not because it runs in the build.
  *
- *   node scripts/import-app-media.mjs
+ *   node scripts/import-app-media.mjs [slug]   (one article's files only)
  *
  * Images  → WebP, long edge capped at 1200 px, into src/assets/conditions/<slug>/
  *           so astro:assets can still emit responsive widths from them.
@@ -153,15 +153,24 @@ const videos = [
   ['Postoperative-care-RC/videos/p2_2.mp4', 'rotator-cuff-tear', 'wall-crawl', null],
   ['Postoperative-care-RC/videos/p2_4.mp4', 'rotator-cuff-tear', 'scapular-squeeze', null],
 
-  // osteoporosis — clips for the cards that had only a still. standing_marching
-  // (sit-to-stand footage after its first second) and single_leg_stand_chair
-  // (no foot ever leaves the floor) are left out.
-  ['Osteoporosis-care/media/exercises/chin_tuck.mp4', 'osteoporosis', 'chin-tuck', null],
+  // osteoporosis — the photographic set of 2026-12-31: ten-second clips. The
+  // chin tuck and shoulder blade squeeze have a still only; the clips made for
+  // them did not show the movement correctly.
+  ['Osteoporosis-care/media/exercises/heel_raises.mp4', 'osteoporosis', 'heel-raises', null],
   ['Osteoporosis-care/media/exercises/hip_hinge.mp4', 'osteoporosis', 'hip-hinge', null],
   ['Osteoporosis-care/media/exercises/safe_pickup.mp4', 'osteoporosis', 'safe-pickup', null],
-  ['Osteoporosis-care/media/exercises/scapular_squeeze.mp4', 'osteoporosis', 'scapular-squeeze', null],
   ['Osteoporosis-care/media/exercises/sit_to_stand_hold.mp4', 'osteoporosis', 'sit-to-stand-hold', null],
+  ['Osteoporosis-care/media/exercises/tandem_stand.mp4', 'osteoporosis', 'tandem-stand', null],
+  ['Osteoporosis-care/media/exercises/wall_pushups.mp4', 'osteoporosis', 'wall-pushups', null],
   ['Osteoporosis-care/media/exercises/weight_shifts.mp4', 'osteoporosis', 'weight-shifts', null],
+  ['Osteoporosis-care/media/anatomy/anat_bone_loss.mp4', 'osteoporosis', 'anat-bone-loss', 'Osteoporosis-care/media/anatomy/anat_bone_loss.jpg'],
+  ['Osteoporosis-care/media/anatomy/anat_spine_fracture.mp4', 'osteoporosis', 'anat-spine-fracture', 'Osteoporosis-care/media/anatomy/anat_spine_fracture.jpg'],
+  ['Osteoporosis-care/media/anatomy/anat_hip_fracture.mp4', 'osteoporosis', 'anat-hip-fracture', 'Osteoporosis-care/media/anatomy/anat_hip_fracture.jpg'],
+  ['Osteoporosis-care/media/anatomy/anat_dxa_scan.mp4', 'osteoporosis', 'anat-dxa-scan', 'Osteoporosis-care/media/anatomy/anat_dxa_scan.jpg'],
+  ['Osteoporosis-care/media/anatomy/anat_calcium_absorption.mp4', 'osteoporosis', 'anat-calcium-absorption', 'Osteoporosis-care/media/anatomy/anat_calcium_absorption.jpg'],
+  ['Osteoporosis-care/media/anatomy/anat_slow_breakdown.mp4', 'osteoporosis', 'anat-slow-breakdown', 'Osteoporosis-care/media/anatomy/anat_slow_breakdown.jpg'],
+  ['Osteoporosis-care/media/anatomy/anat_build_bone.mp4', 'osteoporosis', 'anat-build-bone', 'Osteoporosis-care/media/anatomy/anat_build_bone.jpg'],
+  ['Osteoporosis-care/media/anatomy/anat_muscle_support.mp4', 'osteoporosis', 'anat-muscle-support', 'Osteoporosis-care/media/anatomy/anat_muscle_support.jpg'],
 ];
 
 /**
@@ -173,9 +182,13 @@ const loose = [
   ['Postoperative-care-ACLR/images/pre_4.jpg', 'public/images/exercises/straight-leg-raise.webp', 1024],
 ];
 
+/** With a slug, only that article's files are read and written. */
+const only = process.argv[2];
+
 const rows = [];
 
 for (const [from, slug, name] of images) {
+  if (only && slug !== only) continue;
   const out = join(IMG_OUT, slug, `${name}.webp`);
   await mkdir(dirname(out), { recursive: true });
 
@@ -197,6 +210,7 @@ for (const [from, slug, name] of images) {
 
 const seen = new Map();
 for (const [from, slug, name, still] of videos) {
+  if (only && slug !== only) continue;
   const bytes = await readFile(join(SRC, from));
   const hash = createHash('sha256').update(bytes).digest('hex');
   const out = join(VID_OUT, slug, `${name}.mp4`);
@@ -226,6 +240,7 @@ for (const [from, slug, name, still] of videos) {
 }
 
 for (const [from, out, edge] of loose) {
+  if (only && !out.includes(`/${only}/`)) continue;
   await mkdir(dirname(out), { recursive: true });
   await sharp(join(SRC, from))
     .resize({ width: edge, height: edge, fit: 'inside', withoutEnlargement: true })
