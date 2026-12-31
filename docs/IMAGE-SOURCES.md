@@ -462,7 +462,7 @@ placed where the article is silent. The authoritative list is
 | `src/assets/conditions/frozen-shoulder/external-rotation-stretch.webp` | `Frozen-shoulder-care/media/fs-07-external-rotation-stretch.jpg` | 20 KB |
 | `src/assets/conditions/frozen-shoulder/towel-internal-rotation.webp` | `Frozen-shoulder-care/media/fs-09-towel-internal-rotation.jpg` | 18 KB |
 | `src/assets/conditions/frozen-shoulder/band-external-rotation.webp` | `Frozen-shoulder-care/media/fs-10-band-external-rotation.jpg` | 21 KB |
-| `src/assets/conditions/frozen-shoulder/band-internal-rotation.webp` | `Frozen-shoulder-care/media/fs-11-band-internal-rotation.jpg` | 27 KB |
+| `src/assets/conditions/frozen-shoulder/band-internal-rotation.webp` | `Frozen-shoulder-care/media/fs-11-band-internal-rotation.jpg` | 17 KB |
 | `src/assets/conditions/frozen-shoulder/band-row.webp` | `Frozen-shoulder-care/media/fs-12-band-row.jpg` | 16 KB |
 | `src/assets/conditions/frozen-shoulder/light-forward-raise.webp` | `Frozen-shoulder-care/media/fs-13-light-forward-raise.jpg` | 21 KB |
 | `src/assets/conditions/frozen-shoulder/loaded-carry.webp` | `Frozen-shoulder-care/media/fs-14-loaded-carry.jpg` | 19 KB |
@@ -504,20 +504,20 @@ placed where the article is silent. The authoritative list is
 | `public/media/frozen-shoulder/finger-walk.mp4` | `Frozen-shoulder-care/media/fs-02-finger-walk.mp4` | 1197 KB |
 | `public/media/frozen-shoulder/assisted-external-rotation.mp4` | `Frozen-shoulder-care/media/fs-03-assisted-external-rotation.mp4` | 1228 KB |
 | `public/media/frozen-shoulder/scapular-setting.mp4` | `Frozen-shoulder-care/media/fs-04-scapular-setting.mp4` | 985 KB |
-| `public/media/frozen-shoulder/wall-slide.mp4` | `Frozen-shoulder-care/media/fs-05-wall-slide.mp4` | 1865 KB |
+| `public/media/frozen-shoulder/wall-slide.mp4` | `Frozen-shoulder-care/media/fs-05-wall-slide.mp4` | 472 KB |
 | `public/media/frozen-shoulder/stick-assisted-elevation.mp4` | `Frozen-shoulder-care/media/fs-06-stick-assisted-elevation.mp4` | 1278 KB |
-| `public/media/frozen-shoulder/external-rotation-stretch.mp4` | `Frozen-shoulder-care/media/fs-07-external-rotation-stretch.mp4` | 1176 KB |
+| `public/media/frozen-shoulder/external-rotation-stretch.mp4` | `Frozen-shoulder-care/media/fs-07-external-rotation-stretch.mp4` | 785 KB |
 | `public/media/frozen-shoulder/cross-body-stretch.mp4` | `Frozen-shoulder-care/media/fs-08-cross-body-stretch.mp4` | 1225 KB |
-| `public/media/frozen-shoulder/towel-internal-rotation.mp4` | `Frozen-shoulder-care/media/fs-09-towel-internal-rotation.mp4` | 1316 KB |
+| `public/media/frozen-shoulder/towel-internal-rotation.mp4` | `Frozen-shoulder-care/media/fs-09-towel-internal-rotation.mp4` | 835 KB |
 | `public/media/frozen-shoulder/band-external-rotation.mp4` | `Frozen-shoulder-care/media/fs-10-band-external-rotation.mp4` | 1270 KB |
 | `public/media/frozen-shoulder/band-internal-rotation.mp4` | `Frozen-shoulder-care/media/fs-11-band-internal-rotation.mp4` | 1322 KB |
-| `public/media/frozen-shoulder/band-row.mp4` | `Frozen-shoulder-care/media/fs-12-band-row.mp4` | 1175 KB |
-| `public/media/frozen-shoulder/light-forward-raise.mp4` | `Frozen-shoulder-care/media/fs-13-light-forward-raise.mp4` | 1193 KB |
-| `public/media/frozen-shoulder/loaded-carry.mp4` | `Frozen-shoulder-care/media/fs-14-loaded-carry.mp4` | 1508 KB |
+| `public/media/frozen-shoulder/band-row.mp4` | `Frozen-shoulder-care/media/fs-12-band-row.mp4` | 758 KB |
+| `public/media/frozen-shoulder/light-forward-raise.mp4` | `Frozen-shoulder-care/media/fs-13-light-forward-raise.mp4` | 874 KB |
+| `public/media/frozen-shoulder/loaded-carry.mp4` | `Frozen-shoulder-care/media/fs-14-loaded-carry.mp4` | 917 KB |
 | `public/media/frozen-shoulder/sleep-back-supported.mp4` | `Frozen-shoulder-care/media/fs-sleep-01-back-supported.mp4` | 2324 KB |
-| `public/media/frozen-shoulder/sleep-side-lying.mp4` | `Frozen-shoulder-care/media/fs-sleep-02-side-lying-pillow.mp4` | 1959 KB |
+| `public/media/frozen-shoulder/sleep-side-lying.mp4` | `Frozen-shoulder-care/media/fs-sleep-02-side-lying-pillow.mp4` | 866 KB |
 | `public/media/frozen-shoulder/sleep-propped-upright.mp4` | `Frozen-shoulder-care/media/fs-sleep-03-propped-upright.mp4` | 2168 KB |
-| `public/media/frozen-shoulder/sleep-night-waking.mp4` | `Frozen-shoulder-care/media/fs-sleep-04-night-waking-mobility.mp4` | 1610 KB |
+| `public/media/frozen-shoulder/sleep-night-waking.mp4` | `Frozen-shoulder-care/media/fs-sleep-04-night-waking-mobility.mp4` | 1003 KB |
 | `public/media/frozen-shoulder/ice-or-heat.mp4` | `Frozen-shoulder-care/media/fs-selfcare-01-ice-or-heat.mp4` | 1367 KB |
 | `public/media/frozen-shoulder/getting-dressed.mp4` | `Frozen-shoulder-care/media/fs-selfcare-03-getting-dressed.mp4` | 1785 KB |
 | `public/media/frozen-shoulder/showering.mp4` | `Frozen-shoulder-care/media/fs-selfcare-04-showering.mp4` | 1352 KB |
@@ -750,3 +750,42 @@ Shared Thai and English assets, 20 December 2026. The two WebP files are in
 | bridging.webp | OpenAI image generation for this article, two examples of bone bridging, 960 × 720 | Generated for the site owner under OpenAI terms |
 | support.webp | OpenAI image generation for this article, patient calling for support, 960 × 720 | Generated for the site owner under OpenAI terms |
 | FractureRepair.astro | Original inline SVG blood supply diagram and staged healing animation created in this project | Project Apache-2.0 licence |
+
+## Repaired frozen shoulder clips
+
+December 2026. Five files were replaced with repaired versions from the
+author's frozen shoulder app (`Frozen-shoulder-care/media/`). No new footage.
+
+- `external-rotation-stretch.mp4`, `towel-internal-rotation.mp4`,
+  `band-row.mp4` and `light-forward-raise.mp4`: near the end a prop floated,
+  split or vanished, or the person stood idle. The good part is now looped to
+  10 seconds. This meant re-encoding, so the frames were looked at again, and
+  the re-encoded files no longer carry Google's C2PA credential. The originals
+  did.
+- `band-internal-rotation.webp`: the old picture showed the person twice. It is
+  now a frame from the matching clip.
+
+## Photorealistic frozen shoulder anatomy
+
+December 2026. Made by the author in Google Gemini for the frozen shoulder app
+and copied from `Frozen-shoulder-care/media/`. AI-generated and his; the app's
+commit history records his approval of the anatomy.
+
+| On the site | From | Shows |
+|---|---|---|
+| `frozen-shoulder-anatomy.jpg` | `fs-about-anatomy.jpg` | A **normal** shoulder; the drawing it replaced showed a thickened capsule |
+| `stage-1.webp` to `stage-4.webp` | `fs-stage-1.jpg` to `fs-stage-4.jpg` | The capsule in each stage, same bones and camera |
+| `frozen-shoulder-hero.jpg` | `fs-about-hero.jpg` | The man from the exercise set, in place of the earlier woman |
+| `wall-slide.mp4`, `loaded-carry.mp4` | `fs-05-…`, `fs-14-…` | New clips; the old wall slide showed a different man |
+
+The pictures are in `src/assets/conditions/frozen-shoulder/`, the clips in
+`public/media/frozen-shoulder/`.
+
+`four-stages.mp4` is `fs-about-anatomy.mp4` in the app: the normal and four
+stage pictures blended into one another. No new footage. `sleep-side-lying.mp4`
+and `sleep-night-waking.mp4` were re-cut from the author's own clips, because
+the pyjama sleeves changed length part way through.
+
+`stage-3.webp` was retouched: the Gemini original had open slits in the capsule
+near the socket that could be read as tears. They are covered with fibre
+texture from the same capsule; nothing else in the picture changed.

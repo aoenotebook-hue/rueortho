@@ -117,8 +117,7 @@ const videos = [
   ['Frozen-shoulder-care/media/fs-02-finger-walk.mp4', 'frozen-shoulder', 'finger-walk', 'Frozen-shoulder-care/media/fs-02-finger-walk.jpg'],
   ['Frozen-shoulder-care/media/fs-03-assisted-external-rotation.mp4', 'frozen-shoulder', 'assisted-external-rotation', null],
   ['Frozen-shoulder-care/media/fs-04-scapular-setting.mp4', 'frozen-shoulder', 'scapular-setting', 'Frozen-shoulder-care/media/fs-04-scapular-setting.jpg'],
-  // The wall-slide still is drawn in the set's style and the clip is not, so
-  // its poster is cut from the clip instead.
+  // The wall-slide poster is cut from the clip, by make-video-posters.mjs.
   ['Frozen-shoulder-care/media/fs-05-wall-slide.mp4', 'frozen-shoulder', 'wall-slide', null],
   ['Frozen-shoulder-care/media/fs-06-stick-assisted-elevation.mp4', 'frozen-shoulder', 'stick-assisted-elevation', null],
   ['Frozen-shoulder-care/media/fs-07-external-rotation-stretch.mp4', 'frozen-shoulder', 'external-rotation-stretch', null],
