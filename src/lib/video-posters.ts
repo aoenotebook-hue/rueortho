@@ -11,6 +11,7 @@ import frozenGettingDressed from '/public/media/frozen-shoulder/getting-dressed.
 import frozenGentleMovement from '/public/media/frozen-shoulder/gentle-movement.poster.webp';
 import frozenLevel1 from '/public/media/frozen-shoulder/level-1-self-care.poster.webp';
 import frozenLevel2 from '/public/media/frozen-shoulder/level-2-everyday-reach.poster.webp';
+import frozenLevel3 from '/public/media/frozen-shoulder/level-3-load.poster.webp';
 import frozenLevel4 from '/public/media/frozen-shoulder/level-4-your-life.poster.webp';
 import frozenIceOrHeat from '/public/media/frozen-shoulder/ice-or-heat.poster.webp';
 import frozenLightForwardRaise from '../assets/conditions/frozen-shoulder/light-forward-raise.webp';
@@ -89,6 +90,7 @@ const posters: Record<string, ImageMetadata> = {
   '/media/frozen-shoulder/gentle-movement.mp4': frozenGentleMovement,
   '/media/frozen-shoulder/level-1-self-care.mp4': frozenLevel1,
   '/media/frozen-shoulder/level-2-everyday-reach.mp4': frozenLevel2,
+  '/media/frozen-shoulder/level-3-load.mp4': frozenLevel3,
   '/media/frozen-shoulder/level-4-your-life.mp4': frozenLevel4,
   '/media/frozen-shoulder/ice-or-heat.mp4': frozenIceOrHeat,
   '/media/frozen-shoulder/light-forward-raise.mp4': frozenLightForwardRaise,
