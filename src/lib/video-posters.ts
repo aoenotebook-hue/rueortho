@@ -8,6 +8,10 @@ import frozenExternalRotationStretch from '../assets/conditions/frozen-shoulder/
 import frozenFingerWalk from '/public/media/frozen-shoulder/finger-walk.poster.webp';
 import frozenFourStages from '/public/media/frozen-shoulder/four-stages.poster.webp';
 import frozenGettingDressed from '/public/media/frozen-shoulder/getting-dressed.poster.webp';
+import frozenGentleMovement from '/public/media/frozen-shoulder/gentle-movement.poster.webp';
+import frozenLevel1 from '/public/media/frozen-shoulder/level-1-self-care.poster.webp';
+import frozenLevel2 from '/public/media/frozen-shoulder/level-2-everyday-reach.poster.webp';
+import frozenLevel4 from '/public/media/frozen-shoulder/level-4-your-life.poster.webp';
 import frozenIceOrHeat from '/public/media/frozen-shoulder/ice-or-heat.poster.webp';
 import frozenLightForwardRaise from '../assets/conditions/frozen-shoulder/light-forward-raise.webp';
 import frozenLoadedCarry from '../assets/conditions/frozen-shoulder/loaded-carry.webp';
@@ -82,6 +86,10 @@ const posters: Record<string, ImageMetadata> = {
   '/media/frozen-shoulder/finger-walk.mp4': frozenFingerWalk,
   '/media/frozen-shoulder/four-stages.mp4': frozenFourStages,
   '/media/frozen-shoulder/getting-dressed.mp4': frozenGettingDressed,
+  '/media/frozen-shoulder/gentle-movement.mp4': frozenGentleMovement,
+  '/media/frozen-shoulder/level-1-self-care.mp4': frozenLevel1,
+  '/media/frozen-shoulder/level-2-everyday-reach.mp4': frozenLevel2,
+  '/media/frozen-shoulder/level-4-your-life.mp4': frozenLevel4,
   '/media/frozen-shoulder/ice-or-heat.mp4': frozenIceOrHeat,
   '/media/frozen-shoulder/light-forward-raise.mp4': frozenLightForwardRaise,
   '/media/frozen-shoulder/loaded-carry.mp4': frozenLoadedCarry,
