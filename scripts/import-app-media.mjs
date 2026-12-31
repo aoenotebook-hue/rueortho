@@ -52,10 +52,6 @@ const images = [
   ['Frozen-shoulder-care/media/fs-12-band-row.jpg', 'frozen-shoulder', 'band-row'],
   ['Frozen-shoulder-care/media/fs-13-light-forward-raise.jpg', 'frozen-shoulder', 'light-forward-raise'],
   ['Frozen-shoulder-care/media/fs-14-loaded-carry.jpg', 'frozen-shoulder', 'loaded-carry'],
-  ['Frozen-shoulder-care/media/fs-15-level1-self-care.jpg', 'frozen-shoulder', 'level-1-self-care'],
-  ['Frozen-shoulder-care/media/fs-16-level2-everyday-reach.jpg', 'frozen-shoulder', 'level-2-everyday-reach'],
-  ['Frozen-shoulder-care/media/fs-17-level3-load.jpg', 'frozen-shoulder', 'level-3-load'],
-  ['Frozen-shoulder-care/media/fs-18-level4-return-to-life.jpg', 'frozen-shoulder', 'level-4-your-life'],
 
   // rotator-cuff-tear. The two sleep pictures replace frozen shoulder clips
   // that showed no sling beside text saying to wear it while sleeping.

@@ -410,7 +410,7 @@ prose — the articles carry it as a literal string, so a search and replace ove
 | `public/media/frozen-shoulder/scapular-setting.mp4` | `Frozen-shoulder-care/media/fs-04-scapular-setting.mp4` | Frozen-shoulder-care | 2546 KB |
 | `public/media/frozen-shoulder/wall-slide.mp4` | `Frozen-shoulder-care/media/fs-05-wall-slide.mp4` | Frozen-shoulder-care | 2011 KB |
 | `public/media/frozen-shoulder/cross-body-stretch.mp4` | `Frozen-shoulder-care/media/fs-08-cross-body-stretch.mp4` | Frozen-shoulder-care | 1472 KB |
-| `public/media/frozen-shoulder/sleep-back-supported.mp4` | `Frozen-shoulder-care/media/fs-sleep-01-back-supported.mp4` | Frozen-shoulder-care | 2359 KB |
+| `public/media/frozen-shoulder/sleep-back-supported.mp4` | `Frozen-shoulder-care/media/fs-sleep-01-back-supported.mp4` | Frozen-shoulder-care | 607 KB |
 | `public/media/frozen-shoulder/sleep-side-lying.mp4` | `Frozen-shoulder-care/media/fs-sleep-02-side-lying-pillow.mp4` | Frozen-shoulder-care | 2352 KB |
 | `public/media/frozen-shoulder/sleep-propped-upright.mp4` | `Frozen-shoulder-care/media/fs-sleep-03-propped-upright.mp4` | Frozen-shoulder-care | 1971 KB |
 | `public/media/frozen-shoulder/sleep-night-waking.mp4` | `Frozen-shoulder-care/media/fs-sleep-04-night-waking-mobility.mp4` | Frozen-shoulder-care | 2443 KB |
@@ -468,7 +468,7 @@ placed where the article is silent. The authoritative list is
 | `src/assets/conditions/frozen-shoulder/loaded-carry.webp` | `Frozen-shoulder-care/media/fs-14-loaded-carry.jpg` | 19 KB |
 | `public/media/frozen-shoulder/level-1-self-care.mp4` | `Frozen-shoulder-care/media/fs-15-level1-self-care.mp4`, sound track removed | 956 KB |
 | `public/media/frozen-shoulder/level-2-everyday-reach.mp4` | `Frozen-shoulder-care/media/fs-16-level2-everyday-reach.mp4`, sound track removed | 504 KB |
-| `src/assets/conditions/frozen-shoulder/level-3-load.webp` | `Frozen-shoulder-care/media/fs-17-level3-load.jpg` | 17 KB |
+| `public/media/frozen-shoulder/level-3-load.mp4` | `Frozen-shoulder-care/media/fs-17-level3-load.mp4` | 551 KB |
 | `public/media/frozen-shoulder/level-4-your-life.mp4` | `Frozen-shoulder-care/media/fs-18-level4-return-to-life.mp4`, sound track removed | 885 KB |
 | `public/media/frozen-shoulder/gentle-movement.mp4` | `Frozen-shoulder-care/media/fs-selfcare-02-gentle-movement.mp4`, sound track removed | 1143 KB |
 | `src/assets/conditions/rotator-cuff-tear/stick-assisted-elevation.webp` | `Postoperative-care-RC/images/p2_1.jpg` | 61 KB |
@@ -515,13 +515,13 @@ placed where the article is silent. The authoritative list is
 | `public/media/frozen-shoulder/band-row.mp4` | `Frozen-shoulder-care/media/fs-12-band-row.mp4` | 758 KB |
 | `public/media/frozen-shoulder/light-forward-raise.mp4` | `Frozen-shoulder-care/media/fs-13-light-forward-raise.mp4` | 874 KB |
 | `public/media/frozen-shoulder/loaded-carry.mp4` | `Frozen-shoulder-care/media/fs-14-loaded-carry.mp4` | 917 KB |
-| `public/media/frozen-shoulder/sleep-back-supported.mp4` | `Frozen-shoulder-care/media/fs-sleep-01-back-supported.mp4` | 2324 KB |
+| `public/media/frozen-shoulder/sleep-back-supported.mp4` | `Frozen-shoulder-care/media/fs-sleep-01-back-supported.mp4` | 607 KB |
 | `public/media/frozen-shoulder/sleep-side-lying.mp4` | `Frozen-shoulder-care/media/fs-sleep-02-side-lying-pillow.mp4` | 866 KB |
 | `public/media/frozen-shoulder/sleep-propped-upright.mp4` | `Frozen-shoulder-care/media/fs-sleep-03-propped-upright.mp4` | 2168 KB |
 | `public/media/frozen-shoulder/sleep-night-waking.mp4` | `Frozen-shoulder-care/media/fs-sleep-04-night-waking-mobility.mp4` | 1003 KB |
 | `public/media/frozen-shoulder/ice-or-heat.mp4` | `Frozen-shoulder-care/media/fs-selfcare-01-ice-or-heat.mp4` | 1367 KB |
 | `public/media/frozen-shoulder/getting-dressed.mp4` | `Frozen-shoulder-care/media/fs-selfcare-03-getting-dressed.mp4` | 1785 KB |
-| `public/media/frozen-shoulder/showering.mp4` | `Frozen-shoulder-care/media/fs-selfcare-04-showering.mp4` | 1352 KB |
+| `public/media/frozen-shoulder/showering.mp4` | `Frozen-shoulder-care/media/fs-selfcare-04-showering.mp4` | 695 KB |
 | `public/media/rotator-cuff-tear/pendulum.mp4` | `Postoperative-care-RC/videos/p1_1.mp4` | 365 KB |
 | `public/media/rotator-cuff-tear/wrist-and-elbow.mp4` | `Postoperative-care-RC/videos/p1_2.mp4` | 244 KB |
 | `public/media/rotator-cuff-tear/grip-pump.mp4` | `Postoperative-care-RC/videos/p1_3.mp4` | 223 KB |
