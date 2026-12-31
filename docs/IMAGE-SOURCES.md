@@ -600,6 +600,14 @@ their length, and every `alt` and clip description was rewritten to match.
 | `public/media/osteoporosis/anat-build-bone.mp4` | `Osteoporosis-care/media/anatomy/anat_build_bone.mp4` | 418 KB |
 | `public/media/osteoporosis/anat-muscle-support.mp4` | `Osteoporosis-care/media/anatomy/anat_muscle_support.mp4` | 467 KB |
 
+The article's last two drawings were replaced on 2027-01-01 at the author's
+request, with files made for this site rather than imported from the app:
+
+- `osteoporosis-hero.jpg` is an AI-generated photograph of the same woman, made
+  in the author's Google Flow project (`osteoporosis_hero_2`).
+- `osteoporosis-care.webp` is four of the app's photographs in one frame:
+  `sit_to_stand`, `single_leg_stand_chair`, `safety_outdoors`, `safety_stairs`.
+
 ### Looked at and left out, and why
 
 - **`Osteoporosis-care/media/meds/*.jpg` (seven files).** Drug boxes with real
