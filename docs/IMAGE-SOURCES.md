@@ -466,10 +466,11 @@ placed where the article is silent. The authoritative list is
 | `src/assets/conditions/frozen-shoulder/band-row.webp` | `Frozen-shoulder-care/media/fs-12-band-row.jpg` | 16 KB |
 | `src/assets/conditions/frozen-shoulder/light-forward-raise.webp` | `Frozen-shoulder-care/media/fs-13-light-forward-raise.jpg` | 21 KB |
 | `src/assets/conditions/frozen-shoulder/loaded-carry.webp` | `Frozen-shoulder-care/media/fs-14-loaded-carry.jpg` | 19 KB |
-| `src/assets/conditions/frozen-shoulder/level-1-self-care.webp` | `Frozen-shoulder-care/media/fs-15-level1-self-care.jpg` | 17 KB |
-| `src/assets/conditions/frozen-shoulder/level-2-everyday-reach.webp` | `Frozen-shoulder-care/media/fs-16-level2-everyday-reach.jpg` | 15 KB |
+| `public/media/frozen-shoulder/level-1-self-care.mp4` | `Frozen-shoulder-care/media/fs-15-level1-self-care.mp4`, sound track removed | 956 KB |
+| `public/media/frozen-shoulder/level-2-everyday-reach.mp4` | `Frozen-shoulder-care/media/fs-16-level2-everyday-reach.mp4`, sound track removed | 504 KB |
 | `src/assets/conditions/frozen-shoulder/level-3-load.webp` | `Frozen-shoulder-care/media/fs-17-level3-load.jpg` | 17 KB |
-| `src/assets/conditions/frozen-shoulder/level-4-your-life.webp` | `Frozen-shoulder-care/media/fs-18-level4-return-to-life.jpg` | 40 KB |
+| `public/media/frozen-shoulder/level-4-your-life.mp4` | `Frozen-shoulder-care/media/fs-18-level4-return-to-life.mp4`, sound track removed | 885 KB |
+| `public/media/frozen-shoulder/gentle-movement.mp4` | `Frozen-shoulder-care/media/fs-selfcare-02-gentle-movement.mp4`, sound track removed | 1143 KB |
 | `src/assets/conditions/rotator-cuff-tear/stick-assisted-elevation.webp` | `Postoperative-care-RC/images/p2_1.jpg` | 61 KB |
 | `src/assets/conditions/rotator-cuff-tear/sleep-semi-reclined.webp` | `Postoperative-care-RC/images/sleep_position.jpg` | 49 KB |
 | `src/assets/conditions/rotator-cuff-tear/sleep-side-lying.webp` | `Postoperative-care-RC/images/side_sleeping.jpg` | 48 KB |
@@ -575,10 +576,6 @@ is the one clip still from the first import — see below.
 - **The ACL phase exercises (`p1_*` to `p6_*`) and their nine clips.** The
   article's phase table names no individual exercise, so there is no sentence
   for any of them to sit beside. The app is linked from the article.
-- **`Frozen-shoulder-care/media/fs-selfcare-02-gentle-movement.*` and the
-  level-1/level-2 clips.** The stills for the four levels are placed; a clip
-  for each level would repeat them.
-
 ### The straight-leg raise
 
 `public/images/exercises/straight-leg-raise.webp` **now holds the ACL app's
