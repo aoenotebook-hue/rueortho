@@ -57,7 +57,9 @@ export const apps: CompanionApp[] = [
       th: 'พาคุณทำท่าบริหารข้อไหล่ทีละขั้นตอนพร้อมคลิปสาธิต และแนะนำวิธีจัดท่านอนและใช้ชีวิตประจำวันให้เจ็บน้อยลง',
       en: 'Walks you through shoulder exercises step by step with video, and shows how to sleep and manage daily tasks with less pain.',
     },
-    url: 'https://aoenotebook-hue.github.io/Frozen-shoulder-care/',
+    // The Vercel address, the same one as the clinic poster's QR code. Progress is
+    // saved per address, so two addresses would split a patient's history.
+    url: 'https://frozen-shoulder-care.vercel.app/',
     conditions: ['frozen-shoulder'],
     status: 'live',
   },
