@@ -474,7 +474,6 @@ placed where the article is silent. The authoritative list is
 | `src/assets/conditions/rotator-cuff-tear/stick-assisted-elevation.webp` | `Postoperative-care-RC/images/p2_1.jpg` | 61 KB |
 | `src/assets/conditions/rotator-cuff-tear/sleep-semi-reclined.webp` | `Postoperative-care-RC/images/sleep_position.jpg` | 49 KB |
 | `src/assets/conditions/rotator-cuff-tear/sleep-side-lying.webp` | `Postoperative-care-RC/images/side_sleeping.jpg` | 48 KB |
-| `src/assets/conditions/acl-injury/crutches.webp` | `Postoperative-care-ACLR/images/crutches_weightbearing.jpg` | 27 KB |
 | `src/assets/conditions/acl-injury/desk-work.webp` | `Postoperative-care-ACLR/images/driving_activity.jpg` | 65 KB |
 | `src/assets/conditions/acl-injury/no-smoking.webp` | `Postoperative-care-ACLR/images/smoking_nicotine.jpg` | 18 KB |
 | `src/assets/conditions/osteoporosis/sit-to-stand-hold.webp` | `Osteoporosis-care/media/exercises/sit_to_stand_hold.jpg` | 36 KB |
@@ -674,6 +673,36 @@ which was deleted.
 **Their posters are cut at 9 s, not at 20%** like the others: the clips end on
 the correct position, and at 20% the sleeping one still has the pillow near the
 knee. Do not run `make-video-posters.mjs --force` over them.
+
+## Twelve more ACL clips (2027-01-01)
+
+AI-generated for the ACL app with the author's Google plan (`graft_healing` and
+the joined `acl_care` were finished by code). He approved them on 2027-01-01 and
+asked for them here. Copied verbatim; both languages.
+
+| File | Source | Size |
+|---|---|---|
+| `public/media/acl-injury/new-graft.mp4` | `Postoperative-care-ACLR/videos/acl_graft.mp4` | 169 KB |
+| `public/media/acl-injury/graft-healing.mp4` | `Postoperative-care-ACLR/videos/graft_healing.mp4` | 145 KB |
+| `public/media/acl-injury/recovery-stages.mp4` | `Postoperative-care-ACLR/videos/acl_care.mp4` | 889 KB |
+| `public/media/acl-injury/crutches.mp4` | `Postoperative-care-ACLR/videos/crutches_weightbearing.mp4` | 599 KB |
+| `public/media/acl-injury/brace-skin-check.mp4` | `Postoperative-care-ACLR/videos/brace.mp4` | 354 KB |
+| `public/media/acl-injury/ankle-pumps.mp4` | `Postoperative-care-ACLR/videos/blood_clots.mp4` | 444 KB |
+| `public/media/acl-injury/gentle-heel-slide.mp4` | `Postoperative-care-ACLR/videos/meniscus_repair.mp4` | 209 KB |
+| `public/media/acl-injury/walk-to-jog.mp4` | `Postoperative-care-ACLR/videos/p4_1.mp4` | 661 KB |
+| `public/media/acl-injury/hop-and-hold.mp4` | `Postoperative-care-ACLR/videos/p4_4.mp4` | 369 KB |
+| `public/media/acl-injury/lunge-warm-up.mp4` | `Postoperative-care-ACLR/videos/p6_5.mp4` | 1200 KB |
+| `public/media/acl-injury/soft-landing.mp4` | `Postoperative-care-ACLR/videos/p6_3.mp4` | 352 KB |
+| `public/media/acl-injury/single-leg-balance.mp4` | `Postoperative-care-ACLR/videos/p3_7.mp4` | 329 KB |
+
+`recovery-stages` replaces `acl-injury-care.jpg`, whose first panel put a towel
+under the knee beside text that says never to. `crutches` replaces its still.
+Both stills were deleted. The app's `blood_clots`, `brace` and `meniscus_repair`
+were left out on 2026-09-23 for what they showed; these are new recordings with
+the heel propped, the hinge untouched and a small bend.
+
+Posters were cut by hand at the moment that shows the point of each clip. Do not
+run `make-video-posters.mjs --force` over them.
 
 ## The 2026-09-24 infographic posters
 

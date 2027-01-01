@@ -360,6 +360,18 @@
   max-width: min(100%, calc(min(70vh, 34rem) * 9 / 16));
 }
 
+/* The ACL app's exercise clips, 720x900. */
+.clip-frame-portrait {
+  aspect-ratio: 4 / 5;
+  max-width: min(100%, calc(min(70vh, 34rem) * 4 / 5));
+}
+
+/* Three panels side by side, 1200x492. */
+.clip-frame-strip {
+  aspect-ratio: 100 / 41;
+  max-width: 100%;
+}
+
 .caption {
   font-size: 0.75em;
   line-height: 1.5;
