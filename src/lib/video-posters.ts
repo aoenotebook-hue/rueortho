@@ -41,7 +41,10 @@ import osteoporosisAnatSpineFracture from '/public/media/osteoporosis/anat-spine
 import osteoporosisHeelRaises from '../assets/conditions/osteoporosis/heel-raises.webp';
 import osteoporosisHipHinge from '../assets/conditions/osteoporosis/hip-hinge.webp';
 import osteoporosisSafePickup from '../assets/conditions/osteoporosis/safe-pickup.webp';
+import osteoporosisSeatedRowBand from '../assets/conditions/osteoporosis/seated-row-band.webp';
 import osteoporosisSitToStandHold from '../assets/conditions/osteoporosis/sit-to-stand-hold.webp';
+import osteoporosisSitToStand from '../assets/conditions/osteoporosis/sit-to-stand.webp';
+import osteoporosisSingleLegStandChair from '../assets/conditions/osteoporosis/single-leg-stand-chair.webp';
 import osteoporosisTandemStand from '../assets/conditions/osteoporosis/tandem-stand.webp';
 import osteoporosisWallPushups from '../assets/conditions/osteoporosis/wall-pushups.webp';
 import osteoporosisWeightShifts from '../assets/conditions/osteoporosis/weight-shifts.webp';
@@ -133,7 +136,10 @@ const posters: Record<string, ImageMetadata> = {
   '/media/osteoporosis/heel-raises.mp4': osteoporosisHeelRaises,
   '/media/osteoporosis/hip-hinge.mp4': osteoporosisHipHinge,
   '/media/osteoporosis/safe-pickup.mp4': osteoporosisSafePickup,
+  '/media/osteoporosis/seated-row-band.mp4': osteoporosisSeatedRowBand,
   '/media/osteoporosis/sit-to-stand-hold.mp4': osteoporosisSitToStandHold,
+  '/media/osteoporosis/sit-to-stand.mp4': osteoporosisSitToStand,
+  '/media/osteoporosis/single-leg-stand-chair.mp4': osteoporosisSingleLegStandChair,
   '/media/osteoporosis/tandem-stand.mp4': osteoporosisTandemStand,
   '/media/osteoporosis/wall-pushups.mp4': osteoporosisWallPushups,
   '/media/osteoporosis/weight-shifts.mp4': osteoporosisWeightShifts,

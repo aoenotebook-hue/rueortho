@@ -607,6 +607,21 @@ request, with files made for this site rather than imported from the app:
 - `osteoporosis-care.webp` is four of the app's photographs in one frame:
   `sit_to_stand`, `single_leg_stand_chair`, `safety_outdoors`, `safety_stairs`.
 
+### The app's media on three more pages, 2027-01-02
+
+At the author's request. Instructions are the app's own, from `app-core.js`.
+
+- **Balance and fall prevention:** seven exercises new to the site, kept with
+  the other osteoporosis files. Pictures `sit-to-stand`, `hip-abduction`,
+  `single-leg-stand-chair`, `step-ups`, `tandem-walk`, `backward-walk` and
+  `seated-row-band`, from the files of the same names in
+  `Osteoporosis-care/media/exercises/`, and clips of `sit-to-stand`,
+  `single-leg-stand-chair` and `seated-row-band`. The app hides the band row
+  from patients with a spinal fracture, so its card says to ask first.
+- **Bone density scan:** `anat-dxa-scan.mp4`, already on the site.
+- **Bone is an organ:** `anat-build-bone.mp4`, `anat-calcium-absorption.mp4`
+  and `anat-muscle-support.mp4`, already on the site.
+
 ### Looked at and left out, and why
 
 - **`Osteoporosis-care/media/meds/*.jpg` (seven files).** Drug boxes with real
@@ -620,10 +635,13 @@ request, with files made for this site rather than imported from the app:
   with each medicine's `route` line from `app-core.js`.
 - **`Osteoporosis-care/media/exercises/standing_marching.mp4`** — after its
   first second it is sit-to-stand footage. **`single_leg_stand_chair.mp4`** —
-  no foot leaves the floor in any sampled frame. **`tandem_walk`,
-  `seated_row_band`, `backward_walk`, `hip_abduction`, `step_ups`,
-  `sit_to_stand`, `single_leg_stand_chair` stills** — no card or sentence in
-  the article describes them.
+  no foot leaves the floor in any sampled frame. Both notes are
+  about the clips of 2026-09-23. The app has since replaced
+  `single_leg_stand_chair.mp4`, and the foot does leave the floor in the new one.
+  **`tandem_walk`, `seated_row_band`, `backward_walk`, `hip_abduction`,
+  `step_ups`, `sit_to_stand`, `single_leg_stand_chair`** — no card in the
+  osteoporosis article describes them; placed on the balance page on
+  2027-01-02, see below.
 - **`Postoperative-care-RC/videos/p1_4.mp4`** — filed as passive forward
   elevation, shows someone icing a shoulder. The site keeps the earlier
   table-slide clip for that card. **`p2_3.mp4`** is byte-identical to `p2_1.mp4`.
