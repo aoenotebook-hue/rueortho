@@ -864,7 +864,7 @@ commit history records his approval of the anatomy.
 | On the site | From | Shows |
 |---|---|---|
 | `frozen-shoulder-anatomy.jpg` | `fs-about-anatomy.jpg` | A **normal** shoulder; the drawing it replaced showed a thickened capsule |
-| `stage-1.webp` to `stage-4.webp` | `fs-stage-1.jpg` to `fs-stage-4.jpg` | The capsule in each stage, same bones and camera |
+| `stage-1.mp4` to `stage-4.mp4` | `fs-stage-1.mp4` to `fs-stage-4.mp4` | The capsule changing into each stage, same bones and camera. Each poster is the last frame, which is the stage picture |
 | `frozen-shoulder-hero.jpg` | `fs-about-hero.jpg` | The man from the exercise set, in place of the earlier woman |
 | `wall-slide.mp4`, `loaded-carry.mp4` | `fs-05-…`, `fs-14-…` | New clips; the old wall slide showed a different man |
 
@@ -876,6 +876,6 @@ stage pictures blended into one another. No new footage. `sleep-side-lying.mp4`
 and `sleep-night-waking.mp4` were re-cut from the author's own clips, because
 the pyjama sleeves changed length part way through.
 
-`stage-3.webp` was retouched: the Gemini original had open slits in the capsule
+The stage 3 picture was retouched: the Gemini original had open slits in the capsule
 near the socket that could be read as tears. They are covered with fibre
 texture from the same capsule; nothing else in the picture changed.

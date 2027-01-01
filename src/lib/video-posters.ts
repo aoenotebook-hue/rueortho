@@ -23,6 +23,10 @@ import frozenSleepBackSupported from '/public/media/frozen-shoulder/sleep-back-s
 import frozenSleepNightWaking from '/public/media/frozen-shoulder/sleep-night-waking.poster.webp';
 import frozenSleepProppedUpright from '/public/media/frozen-shoulder/sleep-propped-upright.poster.webp';
 import frozenSleepSideLying from '/public/media/frozen-shoulder/sleep-side-lying.poster.webp';
+import frozenStage1 from '/public/media/frozen-shoulder/stage-1.poster.webp';
+import frozenStage2 from '/public/media/frozen-shoulder/stage-2.poster.webp';
+import frozenStage3 from '/public/media/frozen-shoulder/stage-3.poster.webp';
+import frozenStage4 from '/public/media/frozen-shoulder/stage-4.poster.webp';
 import frozenStickAssistedElevation from '../assets/conditions/frozen-shoulder/stick-assisted-elevation.webp';
 import frozenTowelInternalRotation from '../assets/conditions/frozen-shoulder/towel-internal-rotation.webp';
 import frozenWallSlide from '/public/media/frozen-shoulder/wall-slide.poster.webp';
@@ -111,6 +115,10 @@ const posters: Record<string, ImageMetadata> = {
   '/media/frozen-shoulder/sleep-night-waking.mp4': frozenSleepNightWaking,
   '/media/frozen-shoulder/sleep-propped-upright.mp4': frozenSleepProppedUpright,
   '/media/frozen-shoulder/sleep-side-lying.mp4': frozenSleepSideLying,
+  '/media/frozen-shoulder/stage-1.mp4': frozenStage1,
+  '/media/frozen-shoulder/stage-2.mp4': frozenStage2,
+  '/media/frozen-shoulder/stage-3.mp4': frozenStage3,
+  '/media/frozen-shoulder/stage-4.mp4': frozenStage4,
   '/media/frozen-shoulder/stick-assisted-elevation.mp4': frozenStickAssistedElevation,
   '/media/frozen-shoulder/towel-internal-rotation.mp4': frozenTowelInternalRotation,
   '/media/frozen-shoulder/wall-slide.mp4': frozenWallSlide,
