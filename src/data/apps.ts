@@ -72,7 +72,9 @@ export const apps: CompanionApp[] = [
       th: 'คู่มือการฟื้นตัวหลังผ่าตัดเย็บเอ็นหมุนไหล่ แบ่งเป็นระยะ พร้อมท่าบริหารในแต่ละระยะ วิธีใส่ผ้าคล้องแขน และข้อควรระวัง',
       en: 'A phase-by-phase recovery guide after rotator cuff repair, with the exercises for each phase, how to wear the sling, and what to avoid.',
     },
-    url: 'https://aoenotebook-hue.github.io/Postoperative-care-RC/',
+    // The Vercel address, not GitHub Pages: only Vercel runs the service that
+    // receives the patient's answers.
+    url: 'https://postoperative-care-rc.vercel.app/',
     conditions: ['rotator-cuff-tear'],
     status: 'live',
   },
