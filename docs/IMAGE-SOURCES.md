@@ -537,7 +537,6 @@ placed where the article is silent. The authoritative list is
 | `public/media/osteoporosis/scapular-squeeze.mp4` | `Osteoporosis-care/media/exercises/scapular_squeeze.mp4` | 494 KB |
 | `public/media/osteoporosis/sit-to-stand-hold.mp4` | `Osteoporosis-care/media/exercises/sit_to_stand_hold.mp4` | 270 KB |
 | `public/media/osteoporosis/weight-shifts.mp4` | `Osteoporosis-care/media/exercises/weight_shifts.mp4` | 138 KB |
-| `public/images/exercises/straight-leg-raise.webp` | `Postoperative-care-ACLR/images/pre_4.jpg` | 35 KB |
 
 The earlier table above is the 2026-09-08 import as it was. Where a row appears
 in both, this one is current. `rotator-cuff-tear/passive-forward-elevation.mp4`
@@ -639,7 +638,11 @@ request, with files made for this site rather than imported from the app:
 - **The ACL phase exercises (`p1_*` to `p6_*`) and their nine clips.** The
   article's phase table names no individual exercise, so there is no sentence
   for any of them to sit beside. The app is linked from the article.
+  *Partly superseded on 2027-01-01, see "ACL app clips on other pages".*
+
 ### The straight-leg raise
+
+*Superseded on 2027-01-01: the cards now carry a clip, and this still is deleted.*
 
 `public/images/exercises/straight-leg-raise.webp` **now holds the ACL app's
 `pre_4.jpg`**, replacing the picture that showed the knee bent. The form is
@@ -879,3 +882,49 @@ the pyjama sleeves changed length part way through.
 `stage-3.webp` was retouched: the Gemini original had open slits in the capsule
 near the socket that could be read as tears. They are covered with fibre
 texture from the same capsule; nothing else in the picture changed.
+
+## ACL app clips on other pages (2027-01-01)
+
+At the author's request, app clips that match an exercise or sentence already on
+the site. They are shared by several articles, so they live in
+`public/media/exercises/`. All are AI-generated for the ACL app with his Google
+plan.
+
+| File | Source | Size |
+|---|---|---|
+| `public/media/exercises/thigh-tightening.mp4` | `Postoperative-care-ACLR/videos/pre_1.mp4` | 297 KB |
+| `public/media/exercises/heel-slide.mp4` | `Postoperative-care-ACLR/videos/pre_3.mp4` | 357 KB |
+| `public/media/exercises/straight-leg-raise.mp4` | `Postoperative-care-ACLR/videos/pre_4.mp4` | 238 KB |
+| `public/media/exercises/double-leg-heel-raise.mp4` | `Postoperative-care-ACLR/videos/p2_6.mp4` | 318 KB |
+| `public/media/exercises/single-leg-heel-raise.mp4` | `Postoperative-care-ACLR/videos/p3_6.mp4` | 179 KB |
+| `public/media/exercises/single-leg-stand.mp4` | `Postoperative-care-ACLR/videos/p2_7.mp4` | 448 KB |
+| `public/media/exercises/step-down.mp4` | `Postoperative-care-ACLR/videos/p3_3.mp4` | 221 KB |
+| `public/media/exercises/mini-squat.mp4` | `Postoperative-care-ACLR/videos/p2_3.mp4` | 420 KB |
+| `public/media/exercises/seated-knee-extension.mp4` | `Postoperative-care-ACLR/videos/p3_4.mp4` | 199 KB |
+| `public/media/exercises/single-leg-press.mp4` | `Postoperative-care-ACLR/videos/p3_1.mp4` | 360 KB |
+| `public/media/exercises/step-up.mp4` | `Postoperative-care-ACLR/videos/p2_5.mp4` | 485 KB |
+| `public/media/exercises/crutches-front.mp4` | `Postoperative-care-ACLR/videos/pre_6.mp4` | 488 KB |
+| `public/media/exercises/even-walking.mp4` | `Postoperative-care-ACLR/videos/pre_5.mp4` | 570 KB |
+| `public/media/exercises/hamstring-bridge.mp4` | `Postoperative-care-ACLR/videos/p3_5.mp4` | 244 KB |
+
+All are verbatim copies **except `straight-leg-raise.mp4`**. The app's clip lifts
+the foot well above the other knee, where the cards say "about a hand's width" or
+"level with the other knee". This one uses only the first part of the lift,
+slowed, with a three-second hold, then reversed.
+
+`acl-injury/ankle-pumps`, `ice-and-elevation` and `soft-landing` are also used in
+the meniscus root tear, meniscus tear and patellofemoral pain articles.
+
+Eight stills that the clips replaced were deleted. `quadriceps-setting.webp`
+stays, because a topic card uses it. Posters were cut by hand: do not run
+`make-video-posters.mjs --force` over them.
+
+**Left out:**
+
+- `p1_4` (heel slide after surgery) bends much further than the limited range the
+  meniscus root tear card describes.
+- `p2_2` (stationary bike): the knee osteoarthritis page already has a picture of
+  an older rider, which suits its readers better.
+- `p1_1`, `p1_2`, `p1_3`, `p1_5`, `p1_7` and `p1_8` repeat a clip already used.
+- `p1_6`, `p2_1`, `p2_4`, `p2_8`, `p3_2`, `p3_8`, `p4_2`, `p4_3`, `p4_5`, `p4_6`,
+  `p4_7`, `p5_1` to `p5_7`, `p6_1`, `p6_2` and `p6_6`: no text describes them.

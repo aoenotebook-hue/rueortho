@@ -168,14 +168,8 @@ const videos = [
   ['Osteoporosis-care/media/anatomy/anat_muscle_support.mp4', 'osteoporosis', 'anat-muscle-support', 'Osteoporosis-care/media/anatomy/anat_muscle_support.jpg'],
 ];
 
-/**
- * Loose files: [source path, destination, max edge]. The straight-leg raise
- * replaces a picture that showed the knee bent — this one, from the ACL app's
- * pre-operative set, has the other knee bent and the working leg straight.
- */
-const loose = [
-  ['Postoperative-care-ACLR/images/pre_4.jpg', 'public/images/exercises/straight-leg-raise.webp', 1024],
-];
+/** Loose files: [source path, destination, max edge]. None at present. */
+const loose = [];
 
 /** With a slug, only that article's files are read and written. */
 const only = process.argv[2];
