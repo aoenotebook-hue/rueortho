@@ -1,4 +1,35 @@
 import type { ImageMetadata } from 'astro';
+import aclAclTear from '/public/media/acl-injury/acl-tear.poster.webp';
+import aclAnklePumps from '/public/media/acl-injury/ankle-pumps.poster.webp';
+import aclBraceSkinCheck from '/public/media/acl-injury/brace-skin-check.poster.webp';
+import aclCrutches from '/public/media/acl-injury/crutches.poster.webp';
+import aclGentleHeelSlide from '/public/media/acl-injury/gentle-heel-slide.poster.webp';
+import aclGraftHealing from '/public/media/acl-injury/graft-healing.poster.webp';
+import aclHeelProp from '/public/media/acl-injury/heel-prop.poster.webp';
+import aclHopAndHold from '/public/media/acl-injury/hop-and-hold.poster.webp';
+import aclIceAndElevation from '/public/media/acl-injury/ice-and-elevation.poster.webp';
+import aclLungeWarmUp from '/public/media/acl-injury/lunge-warm-up.poster.webp';
+import aclNewGraft from '/public/media/acl-injury/new-graft.poster.webp';
+import aclRecoveryStages from '/public/media/acl-injury/recovery-stages.poster.webp';
+import aclShowering from '/public/media/acl-injury/showering.poster.webp';
+import aclSingleLegBalance from '/public/media/acl-injury/single-leg-balance.poster.webp';
+import aclSleepHeelOnPillow from '/public/media/acl-injury/sleep-heel-on-pillow.poster.webp';
+import aclSoftLanding from '/public/media/acl-injury/soft-landing.poster.webp';
+import aclWalkToJog from '/public/media/acl-injury/walk-to-jog.poster.webp';
+import exerciseCrutchesFront from '/public/media/exercises/crutches-front.poster.webp';
+import exerciseDoubleLegHeelRaise from '/public/media/exercises/double-leg-heel-raise.poster.webp';
+import exerciseEvenWalking from '/public/media/exercises/even-walking.poster.webp';
+import exerciseHamstringBridge from '/public/media/exercises/hamstring-bridge.poster.webp';
+import exerciseHeelSlide from '/public/media/exercises/heel-slide.poster.webp';
+import exerciseMiniSquat from '/public/media/exercises/mini-squat.poster.webp';
+import exerciseSeatedKneeExtension from '/public/media/exercises/seated-knee-extension.poster.webp';
+import exerciseSingleLegHeelRaise from '/public/media/exercises/single-leg-heel-raise.poster.webp';
+import exerciseSingleLegPress from '/public/media/exercises/single-leg-press.poster.webp';
+import exerciseSingleLegStand from '/public/media/exercises/single-leg-stand.poster.webp';
+import exerciseStepDown from '/public/media/exercises/step-down.poster.webp';
+import exerciseStepUp from '/public/media/exercises/step-up.poster.webp';
+import exerciseStraightLegRaise from '/public/media/exercises/straight-leg-raise.poster.webp';
+import exerciseThighTightening from '/public/media/exercises/thigh-tightening.poster.webp';
 import frozenAssistedExternalRotation from '../assets/conditions/frozen-shoulder/assisted-external-rotation.webp';
 import frozenBandExternalRotation from '../assets/conditions/frozen-shoulder/band-external-rotation.webp';
 import frozenBandInternalRotation from '../assets/conditions/frozen-shoulder/band-internal-rotation.webp';
@@ -94,6 +125,37 @@ import rotatorWristAndElbow from '/public/media/rotator-cuff-tear/wrist-and-elbo
  */
 
 const posters: Record<string, ImageMetadata> = {
+  '/media/acl-injury/acl-tear.mp4': aclAclTear,
+  '/media/acl-injury/ankle-pumps.mp4': aclAnklePumps,
+  '/media/acl-injury/brace-skin-check.mp4': aclBraceSkinCheck,
+  '/media/acl-injury/crutches.mp4': aclCrutches,
+  '/media/acl-injury/gentle-heel-slide.mp4': aclGentleHeelSlide,
+  '/media/acl-injury/graft-healing.mp4': aclGraftHealing,
+  '/media/acl-injury/heel-prop.mp4': aclHeelProp,
+  '/media/acl-injury/hop-and-hold.mp4': aclHopAndHold,
+  '/media/acl-injury/ice-and-elevation.mp4': aclIceAndElevation,
+  '/media/acl-injury/lunge-warm-up.mp4': aclLungeWarmUp,
+  '/media/acl-injury/new-graft.mp4': aclNewGraft,
+  '/media/acl-injury/recovery-stages.mp4': aclRecoveryStages,
+  '/media/acl-injury/showering.mp4': aclShowering,
+  '/media/acl-injury/single-leg-balance.mp4': aclSingleLegBalance,
+  '/media/acl-injury/sleep-heel-on-pillow.mp4': aclSleepHeelOnPillow,
+  '/media/acl-injury/soft-landing.mp4': aclSoftLanding,
+  '/media/acl-injury/walk-to-jog.mp4': aclWalkToJog,
+  '/media/exercises/crutches-front.mp4': exerciseCrutchesFront,
+  '/media/exercises/double-leg-heel-raise.mp4': exerciseDoubleLegHeelRaise,
+  '/media/exercises/even-walking.mp4': exerciseEvenWalking,
+  '/media/exercises/hamstring-bridge.mp4': exerciseHamstringBridge,
+  '/media/exercises/heel-slide.mp4': exerciseHeelSlide,
+  '/media/exercises/mini-squat.mp4': exerciseMiniSquat,
+  '/media/exercises/seated-knee-extension.mp4': exerciseSeatedKneeExtension,
+  '/media/exercises/single-leg-heel-raise.mp4': exerciseSingleLegHeelRaise,
+  '/media/exercises/single-leg-press.mp4': exerciseSingleLegPress,
+  '/media/exercises/single-leg-stand.mp4': exerciseSingleLegStand,
+  '/media/exercises/step-down.mp4': exerciseStepDown,
+  '/media/exercises/step-up.mp4': exerciseStepUp,
+  '/media/exercises/straight-leg-raise.mp4': exerciseStraightLegRaise,
+  '/media/exercises/thigh-tightening.mp4': exerciseThighTightening,
   '/media/frozen-shoulder/assisted-external-rotation.mp4': frozenAssistedExternalRotation,
   '/media/frozen-shoulder/band-external-rotation.mp4': frozenBandExternalRotation,
   '/media/frozen-shoulder/band-internal-rotation.mp4': frozenBandInternalRotation,
