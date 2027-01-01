@@ -98,6 +98,12 @@ import rotatorStickAssistedElevation from '../assets/conditions/rotator-cuff-tea
 import rotatorSupineArmRaise from '/public/media/rotator-cuff-tear/supine-arm-raise.poster.webp';
 import rotatorWallCrawl from '/public/media/rotator-cuff-tear/wall-crawl.poster.webp';
 import rotatorWristAndElbow from '/public/media/rotator-cuff-tear/wrist-and-elbow.poster.webp';
+import aclChangeOfDirection from '/public/media/acl-injury/change-of-direction.poster.webp';
+import aclStrengthTwiceWeekly from '/public/media/acl-injury/strength-twice-weekly.poster.webp';
+import aclTeamPractice from '/public/media/acl-injury/team-practice.poster.webp';
+import exerciseStationaryBike from '/public/media/exercises/stationary-bike.poster.webp';
+import rotatorJobPractice from '/public/media/rotator-cuff-tear/job-practice.poster.webp';
+import rotatorSetOutShirts from '/public/media/rotator-cuff-tear/set-out-shirts.poster.webp';
 
 /**
  * The poster frame of each demonstration clip, for its gallery-card icon.
@@ -232,6 +238,12 @@ const posters: Record<string, ImageMetadata> = {
   '/media/rotator-cuff-tear/supine-arm-raise.mp4': rotatorSupineArmRaise,
   '/media/rotator-cuff-tear/wall-crawl.mp4': rotatorWallCrawl,
   '/media/rotator-cuff-tear/wrist-and-elbow.mp4': rotatorWristAndElbow,
+  '/media/acl-injury/change-of-direction.mp4': aclChangeOfDirection,
+  '/media/acl-injury/strength-twice-weekly.mp4': aclStrengthTwiceWeekly,
+  '/media/acl-injury/team-practice.mp4': aclTeamPractice,
+  '/media/exercises/stationary-bike.mp4': exerciseStationaryBike,
+  '/media/rotator-cuff-tear/job-practice.mp4': rotatorJobPractice,
+  '/media/rotator-cuff-tear/set-out-shirts.mp4': rotatorSetOutShirts,
 };
 
 export function getVideoPoster(src: string): ImageMetadata | undefined {

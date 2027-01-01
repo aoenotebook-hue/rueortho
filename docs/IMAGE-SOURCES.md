@@ -1000,3 +1000,36 @@ as video. They are built from the approved stills by the scripts in the app's
 instruction of 2027-01-01. `rotator-cuff-tear-care.jpg` shows the arm hanging
 free, so it moved from "Surgery" to "Non-surgical treatment", and the shoulder
 rehabilitation page now says to keep the sling on after a repair.
+
+## Six more app clips, after comparing every app file with the site (2027-01-01)
+
+At the author's request every picture and clip in the four apps was compared
+with the files here. All the frozen shoulder and osteoporosis clips were already
+in use. These six were not, and each shows something the text already says.
+Copied verbatim, both languages, no sound track.
+
+| File | Source | The sentence it sits with |
+|---|---|---|
+| `public/media/acl-injury/change-of-direction.mp4` | `Postoperative-care-ACLR/videos/p5_3.mp4` | "Train for sport … change of direction" |
+| `public/media/acl-injury/team-practice.mp4` | `Postoperative-care-ACLR/videos/p5_6.mp4` | "the start of a graded return" |
+| `public/media/acl-injury/strength-twice-weekly.mp4` | `Postoperative-care-ACLR/videos/p6_1.mp4` | "keep training twice a week" |
+| `public/media/exercises/stationary-bike.mp4` | `Postoperative-care-ACLR/videos/p2_2.mp4` | patellofemoral pain: "alternate running with cycling" |
+| `public/media/rotator-cuff-tear/set-out-shirts.mp4` | `Postoperative-care-RC/videos/pre_3.mp4` | "Set aside button-up or zip-front shirts" |
+| `public/media/rotator-cuff-tear/job-practice.mp4` | `Postoperative-care-RC/videos/p4_4.mp4` | "resume sport- or job-specific tasks" |
+
+This supersedes the "left out" notes above for these files. The two rotator cuff
+posters are the app's own stills; the four ACL ones were cut by hand.
+
+**Still left out:**
+
+- Exercises no article names: ACL `p1_6`, `p2_1`, `p2_4`, `p2_8`, `p3_2`, `p3_8`,
+  `p4_2`, `p4_3`, `p4_5`, `p4_6`, `p4_7`, `p5_1`, `p5_2`, `p5_4`, `p5_5`, `p5_7`,
+  `p6_2`, `p6_4`, `p6_6`; rotator cuff `p3_3`, `p4_3`.
+- Repeats of a clip already used: ACL `p1_1`, `p1_2`, `p1_3`, `p1_5`, `p1_7`,
+  `p1_8`, `pre_2`. ACL `p1_4` bends further than the card it would sit on.
+- `wound_care.jpg` shows fingers at the edge of the dressing, beside text that
+  says to leave it in place. `before_surgery.jpg`, `followup_visits.jpg` and
+  `pre_7` have no matching text.
+- `res-rotator-cuff-anatomy.jpg` is only 320 px wide, and the tear clip already
+  starts from a healthy tendon.
+- `Osteoporosis-care/media/meds/`: brand names and printed doses.
