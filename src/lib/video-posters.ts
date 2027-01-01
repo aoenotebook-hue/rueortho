@@ -80,14 +80,22 @@ import osteoporosisTandemStand from '../assets/conditions/osteoporosis/tandem-st
 import osteoporosisWallPushups from '../assets/conditions/osteoporosis/wall-pushups.webp';
 import osteoporosisWeightShifts from '../assets/conditions/osteoporosis/weight-shifts.webp';
 import rotatorActivityPrecautions from '/public/media/rotator-cuff-tear/activity-precautions.poster.webp';
+import rotatorAnatHealing from '/public/media/rotator-cuff-tear/anat-healing.poster.webp';
+import rotatorAnatNoLift from '/public/media/rotator-cuff-tear/anat-no-lift.poster.webp';
+import rotatorAnatRepair from '/public/media/rotator-cuff-tear/anat-repair.poster.webp';
+import rotatorAnatSling from '/public/media/rotator-cuff-tear/anat-sling.poster.webp';
+import rotatorAnatTear from '/public/media/rotator-cuff-tear/anat-tear.poster.webp';
 import rotatorGettingDressed from '/public/media/rotator-cuff-tear/getting-dressed.poster.webp';
 import rotatorGripPump from '/public/media/rotator-cuff-tear/grip-pump.poster.webp';
 import rotatorIce from '/public/media/rotator-cuff-tear/ice.poster.webp';
 import rotatorPassiveForwardElevation from '/public/media/rotator-cuff-tear/passive-forward-elevation.poster.webp';
 import rotatorPendulum from '/public/media/rotator-cuff-tear/pendulum.poster.webp';
 import rotatorScapularSqueeze from '/public/media/rotator-cuff-tear/scapular-squeeze.poster.webp';
+import rotatorSleepSemiReclined from '/public/media/rotator-cuff-tear/sleep-semi-reclined.poster.webp';
+import rotatorSleepSideLying from '/public/media/rotator-cuff-tear/sleep-side-lying.poster.webp';
 import rotatorSlingWear from '/public/media/rotator-cuff-tear/sling-wear.poster.webp';
 import rotatorStickAssistedElevation from '../assets/conditions/rotator-cuff-tear/stick-assisted-elevation.webp';
+import rotatorSupineArmRaise from '/public/media/rotator-cuff-tear/supine-arm-raise.poster.webp';
 import rotatorWallCrawl from '/public/media/rotator-cuff-tear/wall-crawl.poster.webp';
 import rotatorWristAndElbow from '/public/media/rotator-cuff-tear/wrist-and-elbow.poster.webp';
 
@@ -206,14 +214,22 @@ const posters: Record<string, ImageMetadata> = {
   '/media/osteoporosis/wall-pushups.mp4': osteoporosisWallPushups,
   '/media/osteoporosis/weight-shifts.mp4': osteoporosisWeightShifts,
   '/media/rotator-cuff-tear/activity-precautions.mp4': rotatorActivityPrecautions,
+  '/media/rotator-cuff-tear/anat-healing.mp4': rotatorAnatHealing,
+  '/media/rotator-cuff-tear/anat-no-lift.mp4': rotatorAnatNoLift,
+  '/media/rotator-cuff-tear/anat-repair.mp4': rotatorAnatRepair,
+  '/media/rotator-cuff-tear/anat-sling.mp4': rotatorAnatSling,
+  '/media/rotator-cuff-tear/anat-tear.mp4': rotatorAnatTear,
   '/media/rotator-cuff-tear/getting-dressed.mp4': rotatorGettingDressed,
   '/media/rotator-cuff-tear/grip-pump.mp4': rotatorGripPump,
   '/media/rotator-cuff-tear/ice.mp4': rotatorIce,
   '/media/rotator-cuff-tear/passive-forward-elevation.mp4': rotatorPassiveForwardElevation,
   '/media/rotator-cuff-tear/pendulum.mp4': rotatorPendulum,
   '/media/rotator-cuff-tear/scapular-squeeze.mp4': rotatorScapularSqueeze,
+  '/media/rotator-cuff-tear/sleep-semi-reclined.mp4': rotatorSleepSemiReclined,
+  '/media/rotator-cuff-tear/sleep-side-lying.mp4': rotatorSleepSideLying,
   '/media/rotator-cuff-tear/sling-wear.mp4': rotatorSlingWear,
   '/media/rotator-cuff-tear/stick-assisted-elevation.mp4': rotatorStickAssistedElevation,
+  '/media/rotator-cuff-tear/supine-arm-raise.mp4': rotatorSupineArmRaise,
   '/media/rotator-cuff-tear/wall-crawl.mp4': rotatorWallCrawl,
   '/media/rotator-cuff-tear/wrist-and-elbow.mp4': rotatorWristAndElbow,
 };

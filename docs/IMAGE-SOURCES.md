@@ -946,3 +946,57 @@ stays, because a topic card uses it. Posters were cut by hand: do not run
 - `p1_1`, `p1_2`, `p1_3`, `p1_5`, `p1_7` and `p1_8` repeat a clip already used.
 - `p1_6`, `p2_1`, `p2_4`, `p2_8`, `p3_2`, `p3_8`, `p4_2`, `p4_3`, `p4_5`, `p4_6`,
   `p4_7`, `p5_1` to `p5_7`, `p6_1`, `p6_2` and `p6_6`: no text describes them.
+
+## Rotator cuff app media, photographic set (2027-01-01)
+
+At the author's request, the new pictures and ten-second clips from the rotator
+cuff app. They show one man in one style, and the files are the same ones the
+app uses. They replace every earlier rotator cuff clip listed above, and the two
+sleep pictures, which are clips now. The author approved each picture and clip
+for the app. AI-generated with his Google plan, except where noted below.
+
+| File in `public/media/rotator-cuff-tear/` | Source in `Postoperative-care-RC/videos/` | Size |
+|---|---|---|
+| `pendulum.mp4` | `p1_1.mp4` | 612 KB |
+| `wrist-and-elbow.mp4` | `p1_2.mp4` | 618 KB |
+| `grip-pump.mp4` | `p1_3.mp4` | 617 KB |
+| `passive-forward-elevation.mp4` | `p1_4.mp4` | 619 KB |
+| `stick-assisted-elevation.mp4` | `p2_1.mp4` | 620 KB |
+| `wall-crawl.mp4` | `p2_2.mp4` | 618 KB |
+| `supine-arm-raise.mp4` | `p2_3.mp4` | 617 KB |
+| `scapular-squeeze.mp4` | `p2_4.mp4` | 612 KB |
+| `sling-wear.mp4` | `sling_wear.mp4` | 620 KB |
+| `ice.mp4` | `pain_swelling.mp4` | 614 KB |
+| `activity-precautions.mp4` | `activity_precautions.mp4` | 618 KB |
+| `getting-dressed.mp4` | `dressing.mp4` | 621 KB |
+| `sleep-semi-reclined.mp4` | `sleep_position.mp4` | 618 KB |
+| `sleep-side-lying.mp4` | `side_sleeping.mp4` | 613 KB |
+| `anat-tear.mp4` | `anat_tear.mp4` | 597 KB |
+| `anat-repair.mp4` | `anat_repair.mp4` | 610 KB |
+| `anat-healing.mp4` | `anat_healing.mp4` | 615 KB |
+| `anat-no-lift.mp4` | `anat_no_lift.mp4` | 621 KB |
+| `anat-sling.mp4` | `anat_sling.mp4` | 615 KB |
+
+Each poster is the app's own still of the same name from `images/`.
+`stick-assisted-elevation` opens onto its card picture, `p2_1.jpg`.
+
+`anat-tear`, `anat-healing`, `anat-no-lift` and `anat-sling` were not generated
+as video. They are built from the approved stills by the scripts in the app's
+`media-brief/build_*.py`, so the anatomy stays the same in every frame.
+
+`passive-forward-elevation` now shows a therapist lifting the arm, and
+`pendulum` keeps the sling on. Their captions follow the app's own wording.
+`wall-crawl` and `scapular-squeeze` are also used on the shoulder pain page.
+
+**Left out:**
+
+- `pendulum` on the shoulder pain page: that card says to let the arm hang
+  completely loose, and the clip shows it in a sling.
+- `p3_3`, `p4_3` and `p4_4`: the article names none of these exercises.
+- `pre_3` (setting out shirts before surgery): `getting-dressed` now comes from
+  the app's `dressing` clip.
+
+**After a repair, pendulum swings are done in the sling**, on the author's
+instruction of 2027-01-01. `rotator-cuff-tear-care.jpg` shows the arm hanging
+free, so it moved from "Surgery" to "Non-surgical treatment", and the shoulder
+rehabilitation page now says to keep the sling on after a repair.

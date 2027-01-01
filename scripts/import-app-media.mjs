@@ -53,11 +53,8 @@ const images = [
   ['Frozen-shoulder-care/media/fs-13-light-forward-raise.jpg', 'frozen-shoulder', 'light-forward-raise'],
   ['Frozen-shoulder-care/media/fs-14-loaded-carry.jpg', 'frozen-shoulder', 'loaded-carry'],
 
-  // rotator-cuff-tear. The two sleep pictures replace frozen shoulder clips
-  // that showed no sling beside text saying to wear it while sleeping.
+  // rotator-cuff-tear
   ['Postoperative-care-RC/images/p2_1.jpg', 'rotator-cuff-tear', 'stick-assisted-elevation'],
-  ['Postoperative-care-RC/images/sleep_position.jpg', 'rotator-cuff-tear', 'sleep-semi-reclined'],
-  ['Postoperative-care-RC/images/side_sleeping.jpg', 'rotator-cuff-tear', 'sleep-side-lying'],
 
   // acl-injury — the practical care sections, one picture per instruction it
   // shows. blood_clots.jpg (a cushion under the knee) and brace.jpg (hands on
@@ -139,22 +136,28 @@ const videos = [
   ['Frozen-shoulder-care/media/fs-selfcare-03-getting-dressed.mp4', 'frozen-shoulder', 'getting-dressed', 'Frozen-shoulder-care/media/fs-selfcare-03-getting-dressed.jpg'],
   ['Frozen-shoulder-care/media/fs-selfcare-04-showering.mp4', 'frozen-shoulder', 'showering', 'Frozen-shoulder-care/media/fs-selfcare-04-showering.jpg'],
 
-  // rotator-cuff-tear. Same content as the clips they replace, re-encoded by
-  // the author at a seventh of the size. p1_4.mp4 is NOT here: it is filed as
-  // passive forward elevation but shows someone icing a shoulder, so the
-  // table-slide clip already in public/ stays.
-  ['Postoperative-care-RC/videos/p1_1.mp4', 'rotator-cuff-tear', 'pendulum', null],
-  ['Postoperative-care-RC/videos/p1_2.mp4', 'rotator-cuff-tear', 'wrist-and-elbow', null],
-  ['Postoperative-care-RC/videos/p1_3.mp4', 'rotator-cuff-tear', 'grip-pump', null],
-  ['Postoperative-care-RC/videos/sling_wear.mp4', 'rotator-cuff-tear', 'sling-wear', null],
-  ['Postoperative-care-RC/videos/activity_precautions.mp4', 'rotator-cuff-tear', 'activity-precautions', null],
-  ['Postoperative-care-RC/videos/pain_swelling.mp4', 'rotator-cuff-tear', 'ice', null],
-  // pre_3 is "wearing a shirt": lean forward, operated arm first — word for
-  // word the caption the article used to put under a frozen shoulder clip.
-  ['Postoperative-care-RC/videos/pre_3.mp4', 'rotator-cuff-tear', 'getting-dressed', null],
+  // rotator-cuff-tear — the photographic set of 2027-01-01: ten-second clips of
+  // one man, each opening onto the app's own still. `dressing` is the shirt
+  // clip; the app's `pre_3` now shows shirts being set out before surgery.
+  ['Postoperative-care-RC/videos/p1_1.mp4', 'rotator-cuff-tear', 'pendulum', 'Postoperative-care-RC/images/p1_1.jpg'],
+  ['Postoperative-care-RC/videos/p1_2.mp4', 'rotator-cuff-tear', 'wrist-and-elbow', 'Postoperative-care-RC/images/p1_2.jpg'],
+  ['Postoperative-care-RC/videos/p1_3.mp4', 'rotator-cuff-tear', 'grip-pump', 'Postoperative-care-RC/images/p1_3.jpg'],
+  ['Postoperative-care-RC/videos/p1_4.mp4', 'rotator-cuff-tear', 'passive-forward-elevation', 'Postoperative-care-RC/images/p1_4.jpg'],
   ['Postoperative-care-RC/videos/p2_1.mp4', 'rotator-cuff-tear', 'stick-assisted-elevation', null],
-  ['Postoperative-care-RC/videos/p2_2.mp4', 'rotator-cuff-tear', 'wall-crawl', null],
-  ['Postoperative-care-RC/videos/p2_4.mp4', 'rotator-cuff-tear', 'scapular-squeeze', null],
+  ['Postoperative-care-RC/videos/p2_2.mp4', 'rotator-cuff-tear', 'wall-crawl', 'Postoperative-care-RC/images/p2_2.jpg'],
+  ['Postoperative-care-RC/videos/p2_3.mp4', 'rotator-cuff-tear', 'supine-arm-raise', 'Postoperative-care-RC/images/p2_3.jpg'],
+  ['Postoperative-care-RC/videos/p2_4.mp4', 'rotator-cuff-tear', 'scapular-squeeze', 'Postoperative-care-RC/images/p2_4.jpg'],
+  ['Postoperative-care-RC/videos/sling_wear.mp4', 'rotator-cuff-tear', 'sling-wear', 'Postoperative-care-RC/images/sling_wear.jpg'],
+  ['Postoperative-care-RC/videos/pain_swelling.mp4', 'rotator-cuff-tear', 'ice', 'Postoperative-care-RC/images/pain_swelling.jpg'],
+  ['Postoperative-care-RC/videos/activity_precautions.mp4', 'rotator-cuff-tear', 'activity-precautions', 'Postoperative-care-RC/images/activity_precautions.jpg'],
+  ['Postoperative-care-RC/videos/dressing.mp4', 'rotator-cuff-tear', 'getting-dressed', 'Postoperative-care-RC/images/dressing.jpg'],
+  ['Postoperative-care-RC/videos/sleep_position.mp4', 'rotator-cuff-tear', 'sleep-semi-reclined', 'Postoperative-care-RC/images/sleep_position.jpg'],
+  ['Postoperative-care-RC/videos/side_sleeping.mp4', 'rotator-cuff-tear', 'sleep-side-lying', 'Postoperative-care-RC/images/side_sleeping.jpg'],
+  ['Postoperative-care-RC/videos/anat_tear.mp4', 'rotator-cuff-tear', 'anat-tear', 'Postoperative-care-RC/images/anat_tear.jpg'],
+  ['Postoperative-care-RC/videos/anat_repair.mp4', 'rotator-cuff-tear', 'anat-repair', 'Postoperative-care-RC/images/anat_repair.jpg'],
+  ['Postoperative-care-RC/videos/anat_healing.mp4', 'rotator-cuff-tear', 'anat-healing', 'Postoperative-care-RC/images/anat_healing.jpg'],
+  ['Postoperative-care-RC/videos/anat_no_lift.mp4', 'rotator-cuff-tear', 'anat-no-lift', 'Postoperative-care-RC/images/anat_no_lift.jpg'],
+  ['Postoperative-care-RC/videos/anat_sling.mp4', 'rotator-cuff-tear', 'anat-sling', 'Postoperative-care-RC/images/anat_sling.jpg'],
 
   // osteoporosis — the photographic set of 2026-12-31: ten-second clips. The
   // chin tuck and shoulder blade squeeze have a still only; the clips made for
