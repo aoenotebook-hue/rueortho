@@ -46,12 +46,16 @@ export function getClipSize(src: string): ClipSize | undefined {
 }
 
 /**
- * The class that draws a box at the clip's shape — `clip-frame-wide` or
- * `clip-frame-tall`, defined in global.css. A class rather than a computed
- * inline style because the CSP refuses `style=""` attributes outright; every
- * clip on the site is exactly 16:9 or 9:16, so two classes cover them all, and
- * an unreadable file falls back to wide, the shape the frame always had.
+ * The class that draws a box at the clip's shape, defined in global.css. A
+ * class rather than a computed inline style because the CSP refuses `style=""`
+ * attributes outright. The clips come in four shapes: 16:9, 9:16, 4:5 (the ACL
+ * app's exercises) and one 100:41 strip of three panels. Each is matched to the
+ * nearest class, and an unreadable file falls back to wide.
  */
 export function clipFrameClass(size: ClipSize | undefined): string {
-  return size && size.height > size.width ? 'clip-frame-tall' : 'clip-frame-wide';
+  if (!size) return 'clip-frame-wide';
+  const ratio = size.width / size.height;
+  if (ratio < 0.68) return 'clip-frame-tall';
+  if (ratio < 1) return 'clip-frame-portrait';
+  return ratio > 2.1 ? 'clip-frame-strip' : 'clip-frame-wide';
 }

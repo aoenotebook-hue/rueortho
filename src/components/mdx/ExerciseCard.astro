@@ -102,7 +102,7 @@ const playLabel = `${tr('media.play')} — ${title}`;
  * (chin tuck, shoulder-blade squeeze) hides a 9:16 clip, which the landscape
  * size then played at 30rem wide and 75vh tall between black bars.
  */
-const clipIsTall = video ? clipFrameClass(getClipSize(video)) === 'clip-frame-tall' : portrait;
+const clipIsTall = video ? ['clip-frame-tall', 'clip-frame-portrait'].includes(clipFrameClass(getClipSize(video))) : portrait;
 const videoClass = clipIsTall
   ? 'block max-h-[75vh] w-full max-w-[min(20rem,100%)] rounded-[10px] border border-border bg-black'
   : 'block max-h-[75vh] w-full max-w-[min(30rem,100%)] rounded-[10px] border border-border bg-black';
